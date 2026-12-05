@@ -5,59 +5,9 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "$dungeon_access"
         ],
         "children": [
-            {
-                "name": "Underground Waterway island, red-eyed Kotaro, enemy drop",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Red Lump",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AD",
-                        "x": 947,
-                        "y": 459,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Underground Waterway island, red-eyed Jinzaemon, enemy drop",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Red Lump",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AD",
-                        "x": 489,
-                        "y": 1269,
-                        "size": 6
-                    }
-                ]
-            },
             {
                 "name": "start Doujuns quest",
                 "chest_unopened_img": "/images/items/close.png",
@@ -77,14 +27,15 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1563,
-                        "y": 890,
-                        "size": 6
+                        "x": 165,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Doujun after sending subject",
+                "name": "Bottomless Hole, wall in miniboss arena",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -93,7 +44,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lump of Fat Wax",
+                        "name": "Scrap Magnetite",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -102,14 +53,15 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 2077,
-                        "y": 1136,
-                        "size": 6
+                        "x": 185,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Doujun requests Red Carp Eyes",
+                "name": "Underground Waterway, ramp after idol",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -118,7 +70,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Surgeons Stained Letter",
+                        "name": "Scrap Iron",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -127,14 +79,15 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1215,
-                        "y": 2428,
-                        "size": 6
+                        "x": 205,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Doujun for Red Carp Eyes",
+                "name": "Bottomless Hole, alcove in miniboss arena",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -143,7 +96,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Lump of Grave Wax",
+                        "name": "Black Gunpowder",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -152,14 +105,67 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 163,
-                        "y": 2435,
-                        "size": 6
+                        "x": 225,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Underground Waterway island, red-eyed Doujun, enemy drop",
+                "name": "underwater, Underground Waterway #2, 3-item group",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AD",
+                        "x": 245,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, Underground Waterway #3, 3-item group",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AD",
+                        "x": 265,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Bottomless Hole, miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -168,7 +174,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Academics Red Lump",
+                        "name": "Ceremonial Tanto",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -177,9 +183,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 36,
-                        "y": 1750,
-                        "size": 6
+                        "x": 285,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -189,7 +196,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -208,9 +215,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 534,
-                        "y": 688,
-                        "size": 6
+                        "x": 305,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -233,9 +241,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 2450,
-                        "y": 1958,
-                        "size": 6
+                        "x": 165,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -270,9 +279,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1396,
-                        "y": 1386,
-                        "size": 6
+                        "x": 185,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -295,9 +305,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 2232,
-                        "y": 377,
-                        "size": 6
+                        "x": 205,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -320,9 +331,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1668,
-                        "y": 245,
-                        "size": 6
+                        "x": 225,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -345,9 +357,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 2274,
-                        "y": 2288,
-                        "size": 6
+                        "x": 245,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -370,9 +383,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 314,
-                        "y": 372,
-                        "size": 6
+                        "x": 265,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -395,9 +409,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1044,
-                        "y": 774,
-                        "size": 6
+                        "x": 285,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -420,9 +435,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1230,
-                        "y": 1164,
-                        "size": 6
+                        "x": 305,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -445,9 +461,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1536,
-                        "y": 613,
-                        "size": 6
+                        "x": 165,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -470,9 +487,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 924,
-                        "y": 2142,
-                        "size": 6
+                        "x": 185,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -495,9 +513,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1883,
-                        "y": 991,
-                        "size": 6
+                        "x": 205,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -520,9 +539,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1701,
-                        "y": 2266,
-                        "size": 6
+                        "x": 225,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -545,9 +565,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1870,
-                        "y": 1011,
-                        "size": 6
+                        "x": 245,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -557,7 +578,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -570,9 +591,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1336,
-                        "y": 193,
-                        "size": 6
+                        "x": 265,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -582,7 +604,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -595,9 +617,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 731,
-                        "y": 1817,
-                        "size": 6
+                        "x": 285,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -620,9 +643,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1949,
-                        "y": 1040,
-                        "size": 6
+                        "x": 305,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -645,9 +669,10 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 464,
-                        "y": 1815,
-                        "size": 6
+                        "x": 165,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -657,7 +682,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -670,14 +695,67 @@
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1337,
-                        "y": 338,
-                        "size": 6
+                        "x": 185,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Bottomless Hole, wall in miniboss arena",
+                "name": "Underground Waterway island - red-eyed Jinzaemon - enemy drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "red_carp_eyes"
+                ],
+                "sections": [
+                    {
+                        "name": "Red Lump",
+                        "access_rules": [],
+                        "visibility_rules": ["$missable"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AD",
+                        "x": 205,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Underground Waterway island - red-eyed Kotaro - enemy drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "red_carp_eyes"
+                ],
+                "sections": [
+                    {
+                        "name": "Red Lump",
+                        "access_rules": [],
+                        "visibility_rules": ["$missable"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AD",
+                        "x": 225,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Doujun after sending subject",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -686,23 +764,24 @@
                 ],
                 "sections": [
                     {
-                        "name": "Scrap Magnetite",
+                        "name": "Lump of Fat Wax",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 653,
-                        "y": 979,
-                        "size": 6
+                        "x": 245,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Underground Waterway, ramp after idol",
+                "name": "Doujun requests Red Carp Eyes",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -711,118 +790,71 @@
                 ],
                 "sections": [
                     {
-                        "name": "Scrap Iron",
+                        "name": "Surgeons Stained Letter",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1136,
-                        "y": 1320,
-                        "size": 6
+                        "x": 265,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Bottomless Hole, alcove in miniboss arena",
+                "name": "Doujun for Red Carp Eyes",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "red_carp_eyes"
                 ],
                 "sections": [
                     {
-                        "name": "Black Gunpowder",
+                        "name": "Lump of Grave Wax",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 53,
-                        "y": 668,
-                        "size": 6
+                        "x": 285,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "underwater, Underground Waterway #2, 3-item group",
+                "name": "Underground Waterway island, red-eyed Doujun, enemy drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "red_carp_eyes"
                 ],
                 "sections": [
                     {
-                        "name": "Light Coin Purse",
+                        "name": "Academics Red Lump",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AD",
-                        "x": 1343,
-                        "y": 1734,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "underwater, Underground Waterway #3, 3-item group",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Light Coin Purse",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AD",
-                        "x": 2202,
-                        "y": 1886,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Bottomless Hole, miniboss drop",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Ceremonial Tanto",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AD",
-                        "x": 1222,
-                        "y": 2227,
-                        "size": 6
+                        "x": 305,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             }

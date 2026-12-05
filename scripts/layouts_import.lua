@@ -3,7 +3,7 @@ Tracker:AddLayouts("layouts/items/item_grids.json")
 Tracker:AddLayouts("layouts/items/item_arrays_full_game_ap_extras_missable.json")
 
 if (string.find(Tracker.ActiveVariantUID, "map")) then
-    Tracker:AddLayouts("layouts/maps/maps_full_game.json")
+    Tracker:AddLayouts("layouts/maps/full_game.json")
 end
 
 if (string.find(Tracker.ActiveVariantUID, "vertical")) then

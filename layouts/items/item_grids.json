@@ -6,7 +6,7 @@
         "h_alignment": "left",
         "rows": [
             [
-                "prosthetic_tool",
+                "prosthetic",
                 "young_bell",
                 "hidden_temple_key",
                 "gun_fort_key"
@@ -117,20 +117,20 @@
         "h_alignment": "left",
         "rows": [
             [
-                "ashina_eso_text",
                 "persimmon",
-                "taro_persimmon",
                 "holy_chapter_infested",
+                "holy_chapter_dragons_return",
                 "fresh_viscera",
                 "dried_viscera",
-                "rice_for_kuro"
+                "rice_for_kuro",
+                "whisker",
             ],
             [
-                "whisker",
                 "truly_precious_bait_h",
                 "truly_precious_bait_k",
-                "red_carp_eyes",
                 "white_pinwheel",
+                "red_and_white_pinwheel",
+                "red_carp_eyes",
                 "large_fan"
             ]
         ]
@@ -142,10 +142,10 @@
         "h_alignment": "left",
         "rows": [
             [
-                "ashina_eso_text",
                 "persimmon",
-                "taro_persimmon",
-                "holy_chapter_infested"
+                "holy_chapter_infested",
+                "holy_chapter_dragons_return",
+                "large_fan"
             ],
             [
                 "fresh_viscera",
@@ -156,11 +156,11 @@
             [
                 "truly_precious_bait_h",
                 "truly_precious_bait_k",
-                "red_carp_eyes",
-                "white_pinwheel"
+                "white_pinwheel",
+                "red_and_white_pinwheel"
             ],
             [
-                "large_fan"
+                "red_carp_eyes"
             ]
         ]
     }

@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "$ashina_castle_access"
         ],
         "children": [
             {
@@ -31,20 +31,32 @@
                     },
                     {
                         "name": "Pages Diary",
-                        "access_rules": [],
-                        "visibility_rules": [],
+                        "access_rules": ["[$first_invasion_access]"],
+                        "visibility_rules": ["$missable_shura"],
                         "item_count": 1
                     },
                     {
                         "name": "Sweet Rice Ball",
-                        "access_rules": [],
-                        "visibility_rules": [],
+                        "access_rules": ["rice_for_kuro"],
+                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
                         "item_count": 1
                     },
                     {
                         "name": "Okamis Ancient Text",
-                        "access_rules": [],
-                        "visibility_rules": [],
+                        "access_rules": ["[$first_invasion_access]"],
+                        "visibility_rules": ["$missable_shura"],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Sweet Rice Ball (after incense)",
+                        "access_rules": ["$fountainhead_access,rice_for_kuro"],
+                        "visibility_rules": ["$fountainhead_access,$full_game,$missable_full_game,$invert|second_invasion_access"],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Divine Grass (after incense)",
+                        "access_rules": [ "$fountainhead_access" ],
+                        "visibility_rules": ["$fountainhead_access, $full_game,$missable_full_game,$invert|second_invasion_access"],
                         "item_count": 1
                     }
                 ],
@@ -69,8 +81,14 @@
                 "sections": [
                     {
                         "name": "Immortal Severance Scrap",
-                        "access_rules": [],
-                        "visibility_rules": [],
+                        "access_rules": ["[$first_invasion_access]"],
+                        "visibility_rules": ["$missable_shura"],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Secret Passage Key",
+                        "access_rules": ["$second_invasion_access"],
+                        "visibility_rules": ["$second_invasion_access,$full_game"],
                         "item_count": 1
                     }
                 ],
@@ -109,8 +127,8 @@
                 "map_locations": [
                     {
                         "map": "AC_Inside",
-                        "x": 262,
-                        "y": 174,
+                        "x": 200,
+                        "y": 198,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -193,8 +211,8 @@
                 "map_locations": [
                     {
                         "map": "AC_Inside",
-                        "x": 360,
-                        "y": 168,
+                        "x": 330,
+                        "y": 175,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -253,7 +271,33 @@
                 ]
             },
             {
-                "name": "basement, chest room",
+                "name": "basement, chest room, left",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Eel Liver",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC_Inside",
+                        "x": 151,
+                        "y": 839,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "basement, chest room, right",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -266,19 +310,13 @@
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
-                    },
-                    {
-                        "name": "Eel Liver",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AC_Inside",
-                        "x": 161,
-                        "y": 789,
+                        "x": 141,
+                        "y": 729,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -303,35 +341,9 @@
                 "map_locations": [
                     {
                         "map": "AC_Inside",
-                        "x": 436,
-                        "y": 192,
+                        "x": 443,
+                        "y": 195,
                         "size": 10,
-                        "shape": "rect"
-                    }
-                ]
-            },
-            {
-                "name": "Blackhat Badger building, roof, birds nest",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Ungos Sugar",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AC_Inside",
-                        "x": 663,
-                        "y": 1450,
-                        "size": 6,
                         "shape": "rect"
                     }
                 ]
@@ -414,7 +426,7 @@
                     {
                         "map": "AC_Inside",
                         "x": 320,
-                        "y": 375,
+                        "y": 380,
                         "size": 10,
                         "shape": "rect"
                     }

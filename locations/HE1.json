@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            "younglordsbellcharm"
+            "young_bell"
         ],
         "children": [
             {
@@ -19,39 +19,39 @@
                 "sections": [
                     {
                         "name": "Floating Passage Text",
-                        "access_rules": [],
+                        "access_rules": ["treasure_carp_scale:8"],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
                         "name": "Divine Grass",
-                        "access_rules": [],
+                        "access_rules": [ "treasure_carp_scale:1" ],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
                         "name": "Withered Red Gourd",
-                        "access_rules": [],
+                        "access_rules": [ "treasure_carp_scale:3" ],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
-                        "name": "Truly Precious Bait (after trading 6 scales)",
-                        "access_rules": [],
+                        "name": "Mask Fragment Right",
+                        "access_rules": ["treasure_carp_scale:15"],
                         "visibility_rules": [],
+                        "item_count": "1"
+                    },
+                    {
+                        "name": "Truly Precious Bait",
+                        "access_rules": ["$full_game,$fountainhead_access"],
+                        "visibility_rules": ["$full_game, $fountainhead_access, $missable_full_game"],
                         "item_count": 1
                     },
                     {
                         "name": "Lapis Lazuli",
-                        "access_rules": ["trulypreciousbait"],
-                        "visibility_rules": [],
+                        "access_rules": ["$full_game,truly_precious_bait_h,$fountainhead_access"],
+                        "visibility_rules": ["$full_game, $fountainhead_access, $missable_full_game"],
                         "item_count": 1
-                    },
-                    {
-                        "name": "Mask Fragment (Right)",
-                        "access_rules": ["trulypreciousbait"],
-                        "visibility_rules": [],
-                        "item_count": "1"
                     }
                 ],
                 "map_locations": [
@@ -65,38 +65,7 @@
                 ]
             },
             {
-
-                "children": [
-                    {
-                        "name": "Pot Noble Harunaga",
-                        "chest_unopened_img": "/images/items/close.png",
-                        "chest_opened_img": "/images/items/open.png",
-                        "overlay_background": "#000000",
-                        "access_rules": [
-                            " "
-                        ],
-                        "sections": [
-                            {
-                                "name": "Right",
-                                "access_rules": [],
-                                "visibility_rules": [],
-                                "item_count": 1
-                            }
-                        ],
-                        "map_locations": [
-                            {
-                                "map": "HE1",
-                                "x": 498,
-                                "y": 675,
-                                "size": 10,
-                                "shape": "rect"
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "name": "Estate Path shortcut, second right courtyard, NPC",
+                "name": "Estate Path shortcut, second right compound, NPC",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -107,7 +76,7 @@
                     {
                         "name": "Antidote Powder",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game,$invert|hirata2_access"],
                         "item_count": 1
                     }
                 ],
@@ -408,7 +377,7 @@
                 ]
             },
             {
-                "name": "Estate Path shortcut, first right courtyard, house",
+                "name": "Estate Path shortcut, first right compound, house",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -434,7 +403,7 @@
                 ]
             },
             {
-                "name": "Estate Path shortcut, first left courtyard, house",
+                "name": "Estate Path shortcut, first left compound, house",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -491,7 +460,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "prosthetic"
                 ],
                 "sections": [
                     {
@@ -504,7 +473,7 @@
                 "map_locations": [
                     {
                         "map": "HE1",
-                        "x": 1085,
+                        "x": 1095,
                         "y": 454,
                         "size": 10,
                         "shape": "rect"
@@ -512,7 +481,7 @@
                 ]
             },
             {
-                "name": "Estate Path shortcut, first left courtyard, roof",
+                "name": "Estate Path shortcut, first left compound, roof",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -574,8 +543,8 @@
                 "map_locations": [
                     {
                         "map": "HE1",
-                        "x": 544,
-                        "y": 520,
+                        "x": 553,
+                        "y": 517,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -678,8 +647,8 @@
                 "map_locations": [
                     {
                         "map": "HE1",
-                        "x": 554,
-                        "y": 523,
+                        "x": 500,
+                        "y": 393,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -795,7 +764,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "prosthetic"
                 ],
                 "sections": [
                     {
@@ -821,7 +790,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "prosthetic"
                 ],
                 "sections": [
                     {
@@ -842,7 +811,7 @@
                 ]
             },
             {
-                "name": "underwater, Dragonspring Lake, Carp drop",
+                "name": "near first bridge, Carp drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -854,14 +823,66 @@
                         "name": "Treasure Carp Scale",
                         "access_rules": [],
                         "visibility_rules": [],
-                        "item_count": 3
+                        "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "HE1",
-                        "x": 301,
+                        "x": 311,
                         "y": 634,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, Dragonspring Lake, Carp drop #1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "HE1",
+                        "x": 528,
+                        "y": 582,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, Dragonspring Lake, Carp drop #2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "HE1",
+                        "x": 500,
+                        "y": 719,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -911,11 +932,11 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "HE1",
-                        "x": 1146,
-                        "y": 358,
-                        "size": 10,
-                        "shape": "rect"
+                      "map": "HE1",
+                      "x": 1252,
+                      "y": 310,
+                      "size": 10,
+                      "shape": "rect"
                     }
                 ]
             },
@@ -925,7 +946,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -936,17 +957,17 @@
                     }
                 ],
                 "map_locations": [
-                    {
-                        "map": "HE1",
-                        "x": 1252,
-                        "y": 310,
-                        "size": 10,
-                        "shape": "rect"
-                    }
+                  {
+                    "map": "HE1",
+                    "x": 1086,
+                    "y": 358,
+                    "size": 10,
+                    "shape": "rect"
+                  }
                 ]
             },
             {
-                "name": "Estate Path shortcut, first right courtyard, shrine",
+                "name": "Estate Path shortcut, first right compound, shrine",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -977,7 +998,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "prosthetic"
                 ],
                 "sections": [
                     {
@@ -1035,7 +1056,7 @@
                     {
                         "name": "Hidden Temple Key",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game,$invert|hirata2_access"],
                         "item_count": 1
                     }
                 ],
@@ -1046,6 +1067,40 @@
                         "y": 105,
                         "size": 10,
                         "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "burning courtyard, miniboss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "$hirata2_access"
+                ],
+                "visibility_rules": [
+                    "$hirata2_access,$full_game"
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "HE1",
+                        "x": 1106,
+                        "y": 90,
+                        "size": 10
                     }
                 ]
             }
