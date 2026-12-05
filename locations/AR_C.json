@@ -1,24 +1,33 @@
 [
     {
-        "name": "AR_C",
+        "name": "ARC",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "$second_invasion_access"
+        ],
+        "visibility_rules":  [
+            "$second_invasion_access,$full_game"
         ],
         "children": [
             {
-                "name": "Saint Isshin",
+                "name": "final boss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "secret_passage_key"
                 ],
                 "sections": [
                     {
-                        "name": "Memory",
+                        "name": "Memory: Saint Isshin",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Dragon Flash",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -26,10 +35,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AR_C",
+                        "map": "AR",
                         "x": 1358,
-                        "y": 104,
-                        "size": 6
+                        "y": 504,
+                        "size": 10
                     }
                 ]
             },
@@ -51,10 +60,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AR_C",
-                        "x": 1792,
-                        "y": 526,
-                        "size": 6
+                        "map": "AR",
+                        "x": 435,
+                        "y": 486,
+                        "size": 10
                     }
                 ]
             },
@@ -76,10 +85,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AR_C",
-                        "x": 1058,
-                        "y": 928,
-                        "size": 6
+                        "map": "AR",
+                        "x": 780,
+                        "y": 430,
+                        "size": 10
                     }
                 ]
             },
@@ -101,35 +110,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AR_C",
-                        "x": 2392,
-                        "y": 262,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "final boss drop",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Dragon Flash",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AR_C",
-                        "x": 1968,
-                        "y": 268,
-                        "size": 6
+                        "map": "AR",
+                        "x": 470,
+                        "y": 440,
+                        "size": 10
                     }
                 ]
             },
@@ -151,10 +135,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AR_C",
-                        "x": 333,
-                        "y": 1694,
-                        "size": 6
+                        "map": "AR",
+                        "x": 435,
+                        "y": 446,
+                        "size": 10
                     }
                 ]
             }

@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "$svp_access"
         ],
         "children": [
             {
@@ -27,14 +27,15 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1364,
-                        "y": 2250,
-                        "size": 6
+                        "x": 165,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Guardian Ape",
+                "name": "Guardian Ape's Watering Hole, boss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -43,7 +44,13 @@
                 ],
                 "sections": [
                     {
-                        "name": "Memory",
+                        "name": "Memory: Guardian Ape",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Slender Finger",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -52,9 +59,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 30,
-                        "y": 1287,
-                        "size": 6
+                        "x": 185,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -77,9 +85,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 958,
-                        "y": 1586,
-                        "size": 6
+                        "x": 205,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -102,9 +111,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1633,
-                        "y": 1979,
-                        "size": 6
+                        "x": 225,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -127,9 +137,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 311,
-                        "y": 420,
-                        "size": 6
+                        "x": 245,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -164,9 +175,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 506,
-                        "y": 819,
-                        "size": 6
+                        "x": 265,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -189,29 +201,24 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1195,
-                        "y": 2268,
-                        "size": 6
+                        "x": 285,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Sunken Valley Cavern, after killing serpent",
+                "name": "underwater, lake far from Riven Cave entrance, Carp drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
-                        "name": "Dragons Blood Droplet",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    },
-                    {
-                        "name": "Bundled Jizo Statue",
+                        "name": "Treasure Carp Scale",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -220,23 +227,24 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 563,
-                        "y": 1313,
-                        "size": 6
+                        "x": 305,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "left side ledge opposite of 23-enemy cluster",
+                "name": "underwater, lake close to Riven Cave entrance, Carp drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
-                        "name": "Ungos Sugar",
+                        "name": "Treasure Carp Scale",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -245,9 +253,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 973,
-                        "y": 985,
-                        "size": 6
+                        "x": 325,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -270,9 +279,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1376,
-                        "y": 1838,
-                        "size": 6
+                        "x": 285,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -295,9 +305,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 775,
-                        "y": 1149,
-                        "size": 6
+                        "x": 165,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -307,7 +318,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[puppeteer]","[mist_raven_feathers]"
                 ],
                 "sections": [
                     {
@@ -320,9 +331,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 369,
-                        "y": 15,
-                        "size": 6
+                        "x": 185,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -345,9 +357,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 37,
-                        "y": 1965,
-                        "size": 6
+                        "x": 205,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -370,9 +383,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1724,
-                        "y": 950,
-                        "size": 6
+                        "x": 225,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -395,9 +409,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1212,
-                        "y": 248,
-                        "size": 6
+                        "x": 245,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -407,7 +422,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -426,9 +441,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1467,
-                        "y": 2403,
-                        "size": 6
+                        "x": 265,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -451,9 +467,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2346,
-                        "y": 185,
-                        "size": 6
+                        "x": 285,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -476,9 +493,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 887,
-                        "y": 108,
-                        "size": 6
+                        "x": 305,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -501,9 +519,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2326,
-                        "y": 2484,
-                        "size": 6
+                        "x": 325,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -526,9 +545,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2078,
-                        "y": 565,
-                        "size": 6
+                        "x": 165,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -538,7 +558,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -551,9 +571,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1076,
-                        "y": 1719,
-                        "size": 6
+                        "x": 185,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -576,9 +597,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 123,
-                        "y": 230,
-                        "size": 6
+                        "x": 205,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -601,9 +623,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1418,
-                        "y": 1142,
-                        "size": 6
+                        "x": 225,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -613,7 +636,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -626,9 +649,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2064,
-                        "y": 2412,
-                        "size": 6
+                        "x": 245,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -651,9 +675,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1399,
-                        "y": 824,
-                        "size": 6
+                        "x": 265,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -676,9 +701,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 965,
-                        "y": 743,
-                        "size": 6
+                        "x": 305,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -701,9 +727,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2279,
-                        "y": 383,
-                        "size": 6
+                        "x": 325,
+                        "y": 240,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -726,9 +753,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2331,
-                        "y": 1189,
-                        "size": 6
+                        "x": 165,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -751,9 +779,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 341,
-                        "y": 390,
-                        "size": 6
+                        "x": 185,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -776,9 +805,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 614,
-                        "y": 369,
-                        "size": 6
+                        "x": 205,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -801,9 +831,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1586,
-                        "y": 390,
-                        "size": 6
+                        "x": 225,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -813,7 +844,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[puppeteer]","[mist_raven_feathers]"
                 ],
                 "sections": [
                     {
@@ -826,9 +857,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2080,
-                        "y": 501,
-                        "size": 6
+                        "x": 245,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -838,7 +870,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[puppeteer]","[mist_raven_feathers]"
                 ],
                 "sections": [
                     {
@@ -851,9 +883,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 598,
-                        "y": 864,
-                        "size": 6
+                        "x": 265,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -863,7 +896,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -876,9 +909,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2094,
-                        "y": 1554,
-                        "size": 6
+                        "x": 285,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -901,9 +935,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1769,
-                        "y": 1615,
-                        "size": 6
+                        "x": 305,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -926,14 +961,15 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 450,
-                        "y": 1440,
-                        "size": 6
+                        "x": 325,
+                        "y": 280,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Sunken Valley Cavern, lake overlook after killing serpent",
+                "name": "left side ledge opposite of 23-enemy cluster",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -942,7 +978,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Mibu Balloon of Soul",
+                        "name": "Ungos Sugar",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -951,9 +987,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1115,
-                        "y": 862,
-                        "size": 6
+                        "x": 165,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -963,7 +1000,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mibu_breathing"
                 ],
                 "sections": [
                     {
@@ -976,9 +1013,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1814,
-                        "y": 1740,
-                        "size": 6
+                        "x": 185,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -988,7 +1026,10 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                  "$full_game,$fountainhead2_access,$has_any_precious_bait"
+                ],
+                "visibility_rules": [
+                  "$full_game"
                 ],
                 "sections": [
                     {
@@ -1001,9 +1042,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1784,
-                        "y": 2080,
-                        "size": 6
+                        "x": 205,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -1026,9 +1068,10 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 276,
-                        "y": 341,
-                        "size": 6
+                        "x": 225,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -1051,19 +1094,20 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 995,
-                        "y": 1154,
-                        "size": 6
+                        "x": 245,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Sunken Valley Cavern, plunge kill serpent, enemy drop",
+                "name": "Sunken Valley Cavern - plunge kill serpent - enemy drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$senpou_access,puppeteer"
                 ],
                 "sections": [
                     {
@@ -1076,23 +1120,33 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 1975,
-                        "y": 1971,
-                        "size": 6
+                        "x": 265,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "underwater, lake far from Riven Cave entrance, Carp drop",
+                "name": "Sunken Valley Cavern, after killing serpent",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$senpou_access,puppeteer"
+                ],
+                "visibility_rules": [
+                    "$missable"
                 ],
                 "sections": [
                     {
-                        "name": "Treasure Carp Scale",
+                        "name": "Dragons Blood Droplet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Bundled Jizo Statue",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -1101,59 +1155,36 @@
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 2121,
-                        "y": 2340,
-                        "size": 6
+                        "x": 285,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "underwater, lake close to Riven Cave entrance, Carp drop",
+                "name": "Sunken Valley Cavern, lake overlook after killing serpent",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$senpou_access,puppeteer"
                 ],
                 "sections": [
                     {
-                        "name": "Treasure Carp Scale",
+                        "name": "Mibu Balloon of Soul",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "SVP",
-                        "x": 688,
-                        "y": 1504,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Guardian Apes Watering Hole, boss drop",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Slender Finger",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "SVP",
-                        "x": 1388,
-                        "y": 402,
-                        "size": 6
+                        "x": 305,
+                        "y": 320,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             }

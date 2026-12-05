@@ -1,11 +1,14 @@
 [
     {
-        "name": "AC_C",
+        "name": "ACC",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "$second_invasion_access"
+        ],
+        "visibility_rules": [
+            "$second_invasion_access,$full_game"
         ],
         "children": [
             {
@@ -20,41 +23,16 @@
                     {
                         "name": "Mibu Pilgrimage Balloon",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 1795,
-                        "y": 1426,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Emma",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Secret Passage Key",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AC_C",
-                        "x": 917,
-                        "y": 14,
-                        "size": 6
+                        "map": "AC",
+                        "x": 1152,
+                        "y": 606,
+                        "size": 10
                     }
                 ]
             },
@@ -76,10 +54,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 1275,
-                        "y": 835,
-                        "size": 6
+                        "map": "AC",
+                        "x": 940,
+                        "y": 530,
+                        "size": 10
                     }
                 ]
             },
@@ -101,10 +79,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 95,
-                        "y": 2288,
-                        "size": 6
+                        "map": "AC",
+                        "x": 598,
+                        "y": 583,
+                        "size": 10
                     }
                 ]
             },
@@ -126,10 +104,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 2355,
-                        "y": 2197,
-                        "size": 6
+                        "map": "AC",
+                        "x": 635,
+                        "y": 660,
+                        "size": 10
                     }
                 ]
             },
@@ -151,60 +129,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 1007,
-                        "y": 390,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Isshins dojo, near miniboss",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Yasharikus Sugar",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AC_C",
-                        "x": 226,
-                        "y": 2239,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "upper tower, before stairs to Ashina Dojo",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Pellet",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AC_C",
-                        "x": 2359,
-                        "y": 37,
-                        "size": 6
+                        "map": "AC",
+                        "x": 610,
+                        "y": 596,
+                        "size": 10
                     }
                 ]
             },
@@ -226,10 +154,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 1248,
-                        "y": 2156,
-                        "size": 6
+                        "map": "AC",
+                        "x": 453,
+                        "y": 526,
+                        "size": 10
                     }
                 ]
             },
@@ -251,35 +179,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 1360,
-                        "y": 967,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "upper tower, map room",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Adamantite Scrap",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "AC_C",
-                        "x": 376,
-                        "y": 532,
-                        "size": 6
+                        "map": "AC",
+                        "x": 709,
+                        "y": 542,
+                        "size": 10
                     }
                 ]
             },
@@ -301,10 +204,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 550,
-                        "y": 996,
-                        "size": 6
+                        "map": "AC",
+                        "x": 1367,
+                        "y": 327,
+                        "size": 10
                     }
                 ]
             },
@@ -326,10 +229,10 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "AC_C",
-                        "x": 1924,
-                        "y": 2289,
-                        "size": 6
+                        "map": "AC",
+                        "x": 961,
+                        "y": 648,
+                        "size": 10
                     }
                 ]
             }

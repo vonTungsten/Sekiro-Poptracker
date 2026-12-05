@@ -1,12 +1,11 @@
 {
     "settings_popup": {
-        "background": "#000000",
         "type": "array",
         "margin": 5,
         "content": [
             {
                 "type": "group",
-                "header": "Apworld Settings",
+                "header": "APWorld Settings",
                 "dock": "bottom",
                 "content": [
                     {
@@ -17,9 +16,10 @@
                         "h_alignment": "left",
                         "rows": [
                             [
-                                "setting_region_locks",
-                                "setting_carpsanity",
-                                "setting_goal_option"
+                                "goal_option",
+                                "region_locks",
+                                "replace_esoteric_texts_with_skills",
+                                "randomize_headless"
                             ]
                         ]
                     }
