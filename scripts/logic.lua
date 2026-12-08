@@ -1,4 +1,4 @@
-PROSTHETICS = {"shurikenwheel","robertsfirecrackers","flamebarrel","shinobiaxeofthemonkey","mist_raven_feathers","sabimaru","ironfortress","large_fan","gyoubusbrokenhorn","slender_finger"}
+PROSTHETICS = {"shuriken","firecrackers","flame_barrel","shinobi_axe","mist_raven_feathers","sabimaru","iron_fortress","large_fan","broken_horn","slender_finger"}
 
 -- Access Functions
 function ashina_castle_access()

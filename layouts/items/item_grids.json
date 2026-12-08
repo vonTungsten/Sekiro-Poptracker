@@ -1,7 +1,7 @@
 {
-    "shura_item_grid_vertical": {
+    "shura_item_grid_horizontal": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -19,13 +19,29 @@
             ]
         ]
     },
-    "shura_item_grid_horizontal": {
-        "type": "layout",
-        "key": "shura_item_grid_vertical"
+    "shura_item_grid_vertical": {
+        "type": "itemgrid",
+        "item_size": "3, 3",
+        "item_margin": "1, 1",
+        "h_alignment": "left",
+        "rows": [
+            [
+                "prosthetic",
+                "young_bell",
+                "hidden_temple_key",
+                "gun_fort_key",
+                "mortal_blade"
+            ],
+            [
+                "lotus",
+                "shelter_stone",
+                "mibu_breathing"
+            ]
+        ]
     },
     "full_game_item_grid_horizontal": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -41,7 +57,7 @@
     },
     "full_game_item_grid_vertical": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -55,7 +71,7 @@
     },
     "region_lock_item_grid_horizontal": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -72,7 +88,7 @@
     },
     "region_lock_item_grid_vertical": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -80,29 +96,56 @@
                 "whistle",
                 "dungeon_key",
                 "senpou_key",
-                "depths_key"
-            ],
-            [
+                "depths_key",
                 "disbell"
             ]
         ]
     },
+    "prosthetics_item_grid_horizontal": {
+        "type": "itemgrid",
+        "item_size": "3, 3",
+        "item_margin": "1, 1",
+        "h_alignment": "left",
+        "rows": [
+            [
+                "shuriken",
+                "firecrackers",
+                "flame_barrel",
+                "shinobi_axe",
+                "mist_raven_feathers"
+            ],
+            [
+                "broken_horn",
+                "sabimaru",
+                "iron_fortress",
+                "large_fan",
+                "slender_finger"
+            ]
+        ]
+    },
+    "prosthetics_item_grid_vertical": {
+        "type": "layout",
+        "key": "prosthetics_item_grid_horizontal"
+    },
     "unmissable_other_item_grid_horizontal": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
             [
                 "gatehouse_key",
                 "puppeteer",
-                "mist_raven_feathers",
-                "slender_finger"
-            ],
-            [
                 "water_of_the_palace",
                 "precious_bait",
                 "treasure_carp_scale"
+            ],
+            [
+                "dragons_tally_board",
+                "shadowrush",
+                "living_force",
+                "ashina_cross",
+                "high_monk"
             ]
         ]
     },
@@ -112,7 +155,7 @@
     },
     "missable_other_item_grid_horizontal": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -122,22 +165,21 @@
                 "holy_chapter_dragons_return",
                 "fresh_viscera",
                 "dried_viscera",
-                "rice_for_kuro",
-                "whisker",
+                "rice_for_kuro"
             ],
             [
+                "whisker",
                 "truly_precious_bait_h",
                 "truly_precious_bait_k",
                 "white_pinwheel",
                 "red_and_white_pinwheel",
-                "red_carp_eyes",
-                "large_fan"
+                "red_carp_eyes"
             ]
         ]
     },
     "missable_other_item_grid_vertical": {
         "type": "itemgrid",
-        "item_size": "4, 4",
+        "item_size": "3, 3",
         "item_margin": "1, 1",
         "h_alignment": "left",
         "rows": [
@@ -145,21 +187,18 @@
                 "persimmon",
                 "holy_chapter_infested",
                 "holy_chapter_dragons_return",
-                "large_fan"
-            ],
-            [
                 "fresh_viscera",
-                "dried_viscera",
-                "rice_for_kuro",
-                "whisker"
+                "dried_viscera"
             ],
             [
+                "rice_for_kuro",
+                "whisker",
                 "truly_precious_bait_h",
                 "truly_precious_bait_k",
-                "white_pinwheel",
-                "red_and_white_pinwheel"
+                "white_pinwheel"
             ],
             [
+                "red_and_white_pinwheel",
                 "red_carp_eyes"
             ]
         ]

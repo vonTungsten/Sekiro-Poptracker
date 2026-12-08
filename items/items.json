@@ -128,6 +128,79 @@
     "codes": "disbell"
   },
   {
+    "_comment": "Prosthetic tool unlocks"
+  },
+  {
+    "name": "Shuriken Wheel",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/shuriken.png",
+    "initial_active_state": false,
+    "codes": "shuriken"
+  },
+  {
+    "name": "Robert's Firecrackers",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/firecrackers.png",
+    "initial_active_state": false,
+    "codes": "firecrackers"
+  },
+  {
+    "name": "Flame Barrel",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/flame_barrel.png",
+    "initial_active_state": false,
+    "codes": "flame_barrel"
+  },
+  {
+    "name": "Shinobi Axe of the Monkey",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/shinobi_axe.png",
+    "initial_active_state": false,
+    "codes": "shinobi_axe"
+  },
+  {
+    "name": "Mist Raven's Feathers",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/mist_raven_feathers.png",
+    "initial_active_state": false,
+    "codes": "mist_raven_feathers"
+  },
+  {
+    "name": "Gyoubu's Broken Horn",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/broken_horn.png",
+    "initial_active_state": false,
+    "codes": "broken_horn"
+  },
+  {
+    "name": "Sabimaru",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/sabimaru.png",
+    "initial_active_state": false,
+    "codes": "sabimaru"
+  },
+  {
+    "name": "Iron Fortress",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/iron_fortress.png",
+    "initial_active_state": false,
+    "codes": "iron_fortress"
+  },
+  {
+    "name": "Large Fan",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/large_fan.png",
+    "initial_active_state": false,
+    "codes": "large_fan"
+  },
+  {
+    "name": "Slender Finger",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/slender_finger.png",
+    "initial_active_state": false,
+    "codes": "slender_finger"
+  },
+  {
     "_comment": "Extra items that lead to unmissable, non-story checks"
   },
   {
@@ -143,20 +216,6 @@
     "img": "images/items/other_checks/unmissable/puppeteer.png",
     "initial_active_state": false,
     "codes": "puppeteer"
-  },
-  {
-    "name": "Mist Raven's Feathers",
-    "type": "toggle",
-    "img": "images/items/other_checks/unmissable/mist_raven_feathers.png",
-    "initial_active_state": false,
-    "codes": "mist_raven_feathers"
-  },
-  {
-    "name": "Slender Finger",
-    "type": "toggle",
-    "img": "images/items/other_checks/unmissable/slender_finger.png",
-    "initial_active_state": false,
-    "codes": "slender_finger"
   },
   {
     "name": "Water of the Palace",
@@ -195,28 +254,28 @@
   {
     "name": "High Monk",
     "type": "toggle",
-    "img": "images/items/highmonk.png",
+    "img": "images/items/other_checks/unmissable/high_monk.png",
     "initial_active_state": false,
     "codes": "high_monk"
   },
   {
     "name": "Living Force",
     "type": "toggle",
-    "img": "images/items/livingforce.png",
+    "img": "images/items/other_checks/unmissable/living_force.png",
     "initial_active_state": false,
     "codes": "living_force"
   },
   {
     "name": "Ashina Cross",
     "type": "toggle",
-    "img": "images/items/ashinacross.png",
+    "img": "images/items/other_checks/unmissable/ashina_cross.png",
     "initial_active_state": false,
     "codes": "ashina_cross"
   },
   {
     "name": "Shadowrush",
     "type": "toggle",
-    "img": "images/items/shadowrush.png",
+    "img": "images/items/other_checks/unmissable/shadowrush.png",
     "initial_active_state": false,
     "codes": "shadowrush"
   },
@@ -287,20 +346,6 @@
     "codes": "white_pinwheel"
   },
   {
-    "name": "Large Fan",
-    "type": "toggle",
-    "img": "images/items/other_checks/missable/large_fan.png",
-    "initial_active_state": false,
-    "codes": "large_fan"
-  },
-  {
-    "name": "Flame Barrel",
-    "type": "toggle",
-    "img": "images/items/flamebarrel.png",
-    "initial_active_state": false,
-    "codes": "flame_barrel"
-  },
-  {
     "name": "Red Carp Eyes",
     "type": "toggle",
     "img": "images/items/other_checks/missable/red_carp_eyes.png",
@@ -320,6 +365,9 @@
     "img": "images/items/other_checks/missable/truly_precious_bait_h.png",
     "initial_active_state": false,
     "codes": "truly_precious_bait_h"
+  },
+  {
+    "_comment": "Other. TODO: Work out what 'update' is and if we actually need it."
   },
   {
     "name": "update",
