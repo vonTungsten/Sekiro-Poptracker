@@ -291,12 +291,12 @@ function onClear(slot_data)
 
     -- Check multiworld for settings
     Tracker:FindObjectForCode("goal_option").CurrentStage = SD_OPTIONS['goal_option']
-    Tracker:FindObjectForCode("region_locks").CurrentStage = SD_OPTIONS['additional_region_locks']
-    Tracker:FindObjectForCode("replace_esoteric_texts_with_skills").CurrentStage = SD_OPTIONS['replace_esoteric_texts_with_skills']
-    Tracker:FindObjectForCode("enemy_randomizer").CurrentStage = SD_OPTIONS['enemy_randomizer']
-    Tracker:FindObjectForCode("randomize_bosses").CurrentStage = SD_OPTIONS['randomize_bosses']
-    Tracker:FindObjectForCode("randomize_headless").CurrentStage = SD_OPTIONS['randomize_headless']
-    Tracker:FindObjectForCode("randomize_regular_enemies").CurrentStage = SD_OPTIONS['randomize_regular_enemies']
+    Tracker:FindObjectForCode("region_locks").Active = SD_OPTIONS['additional_region_locks'] == 1
+    Tracker:FindObjectForCode("replace_esoteric_texts_with_skills").Active = SD_OPTIONS['replace_esoteric_texts_with_skills'] == 1
+    Tracker:FindObjectForCode("enemy_randomizer").Active = SD_OPTIONS['enemy_randomizer'] == 1
+    Tracker:FindObjectForCode("randomize_bosses").Active = SD_OPTIONS['randomize_bosses'] == 1
+    Tracker:FindObjectForCode("randomize_headless").Active = SD_OPTIONS['randomize_headless'] == 1
+    Tracker:FindObjectForCode("randomize_regular_enemies").Active = SD_OPTIONS['randomize_regular_enemies'] == 1
 
 
     PLAYER_ID = Archipelago.PlayerNumber or -1

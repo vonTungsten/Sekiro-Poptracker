@@ -25,7 +25,7 @@ function UpdateKeyItemLayout()
     else
         filepath = filepath .. "_shura"
     end
-    if Tracker:FindObjectForCode("region_locks").CurrentStage == 1 then
+    if Tracker:FindObjectForCode("region_locks").Active then
         filepath = filepath .. "_ap_extras"
     end
     if Tracker:FindObjectForCode("setting_show_missable").Active then

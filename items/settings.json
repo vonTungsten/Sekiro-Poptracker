@@ -23,135 +23,52 @@
   },
   {
     "name": "Additional Progression Blockers",
-    "type": "progressive",
-    "loop": true,
-    "allow_disabled": false,
-    "initial_stage_idx": 1,
-    "codes": "region_locks",
-    "stages": [
-      {
-        "codes": "region_locks_off",
-        "img": "images/items/story_progress/ap_extras/whistle.png",
-        "name": "Additional Progression Blockers: Off",
-        "inherit_codes": true
-      },
-      {
-        "codes": "region_locks_on",
-        "img": "images/items/story_progress/ap_extras/whistle.png",
-        "name": "Additional Progression Blockers: On",
-        "inherit_codes": true
-      }
-    ]
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/whistle.png",
+    "initial_active_state": true,
+    "codes": "region_locks"
   },
   {
     "name": "Replace Esoteric Texts with Skills",
-    "type": "progressive",
-    "loop": true,
-    "allow_disabled": false,
-    "initial_stage_idx": 0,
-    "codes": "replace_esoteric_texts_with_skills",
-    "stages": [
-      {
-        "codes": "esoteric_texts_off",
-        "img": "images/settings/fullgame.png",
-        "name": "Replace Esoteric Texts with Skills - Off",
-        "inherit_codes": true
-      },
-      {
-        "codes": "esoteric_texts_on",
-        "img": "images/settings/shura.png",
-        "name": "Replace Esoteric Texts with Skills - On",
-        "inherit_codes": true
-      }
-    ]
+    "type": "toggle",
+    "img": "images/settings/replace_esoteric_texts_with_skills.png",
+    "initial_active_state": false,
+    "codes": "replace_esoteric_texts_with_skills"
   },
   {
     "name": "Enemy Randomizer",
-    "type": "progressive",
-    "loop": true,
-    "allow_disabled": false,
-    "initial_stage_idx": 1,
-    "codes": "enemy_randomizer",
-    "stages": [
-      {
-        "codes": "enemy_rando_off",
-        "img": "images/settings/enemy_randomizer.png",
-        "name": "Enemy Randomizer: Off",
-        "inherit_codes": true
-      },
-      {
-        "codes": "enemy_rando_on",
-        "img": "images/settings/enemy_randomizer.png",
-        "name": "Enemy Randomizer: On",
-        "inherit_codes": true
-      }
-    ]
+    "type": "toggle",
+    "img": "images/settings/enemy_randomizer.png",
+    "initial_active_state": true,
+    "codes": "enemy_randomizer"
   },
   {
     "name": "Randomize Bosses",
-    "type": "progressive",
-    "loop": true,
-    "allow_disabled": false,
-    "initial_stage_idx": 1,
-    "codes": "randomize_bosses",
-    "stages": [
-      {
-        "codes": "randomize_bosses_off",
-        "img": "images/settings/randomize_bosses.png",
-        "name": "Randomize Bosses: Off",
-        "inherit_codes": true
-      },
-      {
-        "codes": "randomize_bosses_on",
-        "img": "images/settings/randomize_bosses.png",
-        "name": "Randomize Bosses: On",
-        "inherit_codes": true
-      }
-    ]
+    "type": "toggle",
+    "img": "images/settings/randomize_bosses.png",
+    "initial_active_state": true,
+    "codes": "randomize_bosses"
+  },
+  {
+    "name": "Randomize Mini-bosses",
+    "type": "toggle",
+    "img": "images/settings/randomize_minibosses.jpg",
+    "initial_active_state": true,
+    "codes": "randomize_minibosses"
   },
   {
     "name": "Randomize Headless",
-    "type": "progressive",
-    "loop": true,
-    "allow_disabled": false,
-    "initial_stage_idx": 0,
-    "codes": "randomize_headless",
-    "stages": [
-      {
-        "codes": "randomize_headless_off",
-        "img": "images/settings/randomize_headless.png",
-        "name": "Randomize Headless: Off",
-        "inherit_codes": true
-      },
-      {
-        "codes": "randomize_headless_on",
-        "img": "images/settings/randomize_headless.png",
-        "name": "Randomize Headless: On",
-        "inherit_codes": true
-      }
-    ]
+    "type": "toggle",
+    "img": "images/settings/randomize_headless.png",
+    "initial_active_state": false,
+    "codes": "randomize_headless"
   },
   {
     "name": "Randomize Regular Enemies",
-    "type": "progressive",
-    "loop": true,
-    "allow_disabled": false,
-    "initial_stage_idx": 1,
-    "codes": "randomize_regular_enemies",
-    "stages": [
-      {
-        "codes": "randomize_regular_enemies_off",
-        "img": "images/settings/randomize_regular_enemies.png",
-        "name": "Randomize Regular Enemies: Off",
-        "inherit_codes": true
-      },
-      {
-        "codes": "randomize_regular_enemies_on",
-        "img": "images/settings/randomize_regular_enemies.png",
-        "name": "Randomize Regular Enemies: On",
-        "inherit_codes": true
-      }
-    ]
+    "type": "toggle",
+    "img": "images/settings/randomize_regular_enemies.jpg",
+    "initial_active_state": true,
+    "codes": "randomize_regular_enemies"
   },
   {
     "name": "Show Missable Locations",

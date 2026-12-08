@@ -2,7 +2,7 @@ PROSTHETICS = {"shuriken","firecrackers","flame_barrel","shinobi_axe","mist_rave
 
 -- Access Functions
 function ashina_castle_access()
-	if has("region_locks_on") then
+	if has("region_locks") then
 		return has("whistle")
 		and has("prosthetic")
 		and is_collected("@AC/Ashina Castle entrance - miniboss drop/Shinobi Medicine Rank 2")
@@ -11,7 +11,7 @@ function ashina_castle_access()
 end
 
 function dungeon_access()
-	if has("region_locks_on") then
+	if has("region_locks") then
 		return has("dungeon_key")
 		and ashina_castle_access()
 	end
@@ -19,7 +19,7 @@ function dungeon_access()
 end
 
 function depths_access()
-	if has("region_locks_on") then
+	if has("region_locks") then
 		return has("depths_key")
 		and dungeon_access()
 	end
@@ -27,7 +27,7 @@ function depths_access()
 end
 
 function senpou_access()
-	if has("region_locks_on") then
+	if has("region_locks") then
 		return has("senpou_key")
 		and dungeon_access()
 	end
@@ -35,7 +35,7 @@ function senpou_access()
 end
 
 function sv_access()
-	if has("region_locks_on") then
+	if has("region_locks") then
 		return has("disbell")
 		and ashina_castle_access()
 	end
@@ -98,7 +98,7 @@ function has_any_precious_bait()
 end
 
 function headless_logic()
-	if has("randomize_headless_off") then
+	if not has("randomize_headless") or not has("enemy_randomizer") then
 		return has("dragons_tally_board")
 	end
 	return true
@@ -113,14 +113,14 @@ function shura()
 end
 
 function shinobi_text()
-	if has("esoteric_texts_on") then
+	if has("replace_esoteric_texts_with_skills") then
 		return ashina_castle_access()
 	end
 	return has("prosthetic")
 end
 
 function mushin()
-	if has("esoteric_texts_on") then
+	if has("replace_esoteric_texts_with_skills") then
 		return has("shadowrush") or has("living_force")
 		or has("ashina_cross") or has("high_monk")
 	end
@@ -128,7 +128,7 @@ function mushin()
 end
 
 function mushin_visib()
-	return has("esoteric_texts_on")
+	return has("replace_esoteric_texts_with_skills")
 end
 
 function missable()
@@ -144,7 +144,7 @@ function missable_full_game()
 end
 
 function headless_ape_logic()
-	if has("enemy_randomizer_on") and has("randomize_bosses_on") then
+	if has("enemy_randomizer") and has("randomize_bosses") then
 		return true
 	end
 	return has("mortal_blade")
