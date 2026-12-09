@@ -84,7 +84,7 @@
                 "sections": [
                     {
                         "name": "Truly Precious Bait",
-                        "access_rules": ["treasure_carp_scale:28)"],
+                        "access_rules": ["treasure_carp_scale:28"],
                         "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }

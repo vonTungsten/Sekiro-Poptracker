@@ -18,7 +18,7 @@
 				],
 				"sections": [
 					{
-						"name": "Memory - Lady Butterfly",
+						"name": "Memory: Lady Butterfly",
 						"access_rules": ["prosthetic,hidden_temple_key"],
 						"visibility_rules": [],
 						"item_count": 1
@@ -36,7 +36,7 @@
 						"item_count": 1
 					},
 					{
-						"name": "Memory - Foster Father",
+						"name": "Memory: Foster Father",
 						"access_rules": ["$hirata2_access"],
 						"visibility_rules": ["$hirata2_access,$full_game"],
 						"item_count": 1
