@@ -8,7 +8,7 @@
             "$second_invasion_access"
         ],
         "visibility_rules":  [
-            "$second_invasion_access,$full_game"
+            "$full_game"
         ],
         "children": [
             {
@@ -32,7 +32,8 @@
                         "map": "AO",
                         "x": 1120,
                         "y": 413,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -63,7 +64,8 @@
                         "map": "AO",
                         "x": 275,
                         "y": 235,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -88,7 +90,8 @@
                         "map": "AO",
                         "x": 900,
                         "y": 116,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -113,7 +116,8 @@
                         "map": "AO",
                         "x": 1070,
                         "y": 323,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -138,7 +142,8 @@
                         "map": "AO",
                         "x": 1227,
                         "y": 557,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -163,7 +168,8 @@
                         "map": "AO",
                         "x": 890,
                         "y": 289,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -188,7 +194,8 @@
                         "map": "AO",
                         "x": 1260,
                         "y": 723,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -213,7 +220,8 @@
                         "map": "AO",
                         "x": 359,
                         "y": 251,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -238,7 +246,8 @@
                         "map": "AO",
                         "x": 1234,
                         "y": 773,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -263,7 +272,8 @@
                         "map": "AO",
                         "x": 737,
                         "y": 180,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -288,7 +298,8 @@
                         "map": "AO",
                         "x": 882,
                         "y": 254,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -313,7 +324,8 @@
                         "map": "AO",
                         "x": 920,
                         "y": 230,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -338,7 +350,8 @@
                         "map": "AO",
                         "x": 1080,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -363,7 +376,8 @@
                         "map": "AO",
                         "x": 1070,
                         "y": 338,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -388,7 +402,8 @@
                         "map": "AO",
                         "x": 1150,
                         "y": 405,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -413,7 +428,8 @@
                         "map": "AO",
                         "x": 1285,
                         "y": 696,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -438,7 +454,8 @@
                         "map": "AO",
                         "x": 1250,
                         "y": 698,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -463,7 +480,8 @@
                         "map": "AO",
                         "x": 360,
                         "y": 310,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -488,7 +506,8 @@
                         "map": "AO",
                         "x": 845,
                         "y": 270,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             }

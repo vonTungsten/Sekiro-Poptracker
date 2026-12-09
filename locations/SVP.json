@@ -1044,8 +1044,8 @@
                         "map": "SVP",
                         "x": 205,
                         "y": 320,
-                        "size": 10,
-                        "shape": "rect"
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },

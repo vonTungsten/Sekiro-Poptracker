@@ -200,7 +200,7 @@
                     {
                         "name": "Snap Seed",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -226,7 +226,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -252,7 +252,7 @@
                     {
                         "name": "Ungos Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -278,7 +278,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -304,7 +304,7 @@
                     {
                         "name": "Ungos Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -330,7 +330,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -356,7 +356,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -382,7 +382,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -512,7 +512,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -706,7 +706,7 @@
                     {
                         "name": "Ungos Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -729,7 +729,7 @@
                     " "
                 ],
                 "visibility_rules": [
-                    "$missable_full_game,$invert|second_invasion_access"
+                    "$missable_full_game"
                 ],
                 "sections": [
                     {
@@ -767,7 +767,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -793,7 +793,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -819,7 +819,7 @@
                     {
                         "name": "Akos Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -845,7 +845,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -923,7 +923,7 @@
                     {
                         "name": "Bundled Jizo Statue",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1001,7 +1001,7 @@
                     {
                         "name": "Akos Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1027,7 +1027,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1053,7 +1053,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1183,7 +1183,7 @@
                     {
                         "name": "Gachiins Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1209,7 +1209,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1313,7 +1313,7 @@
                     {
                         "name": "Herb Catalogue Scrap",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1339,7 +1339,7 @@
                     {
                         "name": "Black Gunpowder",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],

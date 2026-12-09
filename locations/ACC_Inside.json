@@ -8,7 +8,7 @@
             "$second_invasion_access"
         ],
         "visibility_rules": [
-            "$second_invasion_access,$full_game"
+            "$full_game"
         ],
         "children": [
             {
@@ -32,7 +32,8 @@
                         "map": "AC_Inside",
                         "x": 340,
                         "y": 480,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -57,7 +58,8 @@
                         "map": "AC_Inside",
                         "x": 197,
                         "y": 277,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -82,7 +84,8 @@
                         "map": "AC_Inside",
                         "x": 430,
                         "y": 150,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             }

@@ -32,13 +32,13 @@
 					{
 						"name": "Aromatic Flower",
 						"access_rules": ["$hirata2_access"],
-						"visibility_rules": ["$hirata2_access,$full_game"],
+						"visibility_rules": ["$full_game"],
 						"item_count": 1
 					},
 					{
 						"name": "Memory: Foster Father",
 						"access_rules": ["$hirata2_access"],
-						"visibility_rules": ["$hirata2_access,$full_game"],
+						"visibility_rules": ["$full_game"],
 						"item_count": 1
 					}
 				],
@@ -60,7 +60,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -75,7 +75,8 @@
 						"map": "HE2",
 						"x": 813,
 						"y": 951,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -88,7 +89,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -103,7 +104,8 @@
 						"map": "HE2",
 						"x": 900,
 						"y": 847,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -116,7 +118,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -131,7 +133,8 @@
 						"map": "HE2",
 						"x": 900,
 						"y": 582,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -153,7 +156,7 @@
 					{
 						"name": "Fulminated Mercury",
 						"access_rules": [ "$hirata2_access" ],
-						"visibility_rules": [ "$hirata2_access,$full_game" ],
+						"visibility_rules": [ "$full_game" ],
 						"item_count": 1
 					}
 				],
@@ -175,7 +178,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -190,7 +193,8 @@
 						"map": "HE2",
 						"x": 810,
 						"y": 798,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -203,7 +207,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -218,7 +222,8 @@
 						"map": "HE2",
 						"x": 900,
 						"y": 614,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -240,13 +245,13 @@
 					{
 						"name": "Light Coin Purse #2",
 						"access_rules": ["$hirata2_access"],
-						"visibility_rules": ["$hirata2_access,$full_game"],
+						"visibility_rules": ["$full_game"],
 						"item_count": 1
 					},
 					{
 						"name": "Ashina Sake",
 						"access_rules": ["$hirata2_access"],
-						"visibility_rules": ["$hirata2_access,$full_game"],
+						"visibility_rules": ["$full_game"],
 						"item_count": 1
 					}
 				],
@@ -269,7 +274,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -284,7 +289,8 @@
 						"map": "HE2",
 						"x": 875,
 						"y": 425,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -297,7 +303,7 @@
 					"$hirata2_access"
 				],
 				"visibility_rules": [
-					"$hirata2_access,$full_game"
+					"$full_game"
 				],
 				"sections": [
 					{
@@ -312,7 +318,8 @@
 						"map": "HE2",
 						"x": 832,
 						"y": 488,
-						"size": 10
+						"size": 14,
+						"shape": "diamond"
 					}
 				]
 			},
@@ -328,7 +335,7 @@
 					{
 						"name": "Unrefined Sake",
 						"access_rules": ["prosthetic"],
-						"visibility_rules": ["$missable_full_game,$invert|hirata2_access"],
+						"visibility_rules": ["$missable_full_game"],
 						"item_count": 1
 					},
 					{
@@ -340,7 +347,7 @@
 					{
 						"name": "Prayer Bead #2",
 						"access_rules": [ "$hirata2_access" ],
-						"visibility_rules": [ "$hirata2_access,$full_game" ],
+						"visibility_rules": [ "$full_game" ],
 						"item_count": 1
 					}
 				],
@@ -349,8 +356,7 @@
 						"map": "HE2",
 						"x": 880,
 						"y": 614,
-						"size": 10,
-						"shape": "rect"
+						"size": 10
 					}
 				]
 			},
@@ -366,7 +372,7 @@
 					{
 						"name": "Snap Seed",
 						"access_rules": [],
-						"visibility_rules": ["$missable_full_game,$invert|hirata2_access"],
+						"visibility_rules": ["$missable_full_game"],
 						"item_count": 1
 					}
 				],

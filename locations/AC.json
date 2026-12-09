@@ -20,7 +20,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -46,7 +46,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -72,7 +72,7 @@
                     {
                         "name": "Akos Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -98,7 +98,7 @@
                     {
                         "name": "Light Coin Purse",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -124,7 +124,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -150,7 +150,7 @@
                     {
                         "name": "Scrap Iron",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -176,7 +176,7 @@
                     {
                         "name": "Scrap Iron",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -202,7 +202,7 @@
                     {
                         "name": "Gachiins Sugar",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -228,7 +228,7 @@
                     {
                         "name": "Black Gunpowder",
                         "access_rules": [],
-                        "visibility_rules": ["$missable,$invert|first_invasion_access"],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -501,7 +501,7 @@
                     {
                         "name": "Light Coin Purse",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -889,7 +889,7 @@
                     {
                         "name": "Black Gunpowder",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1461,7 +1461,7 @@
                     {
                         "name": "Scrap Magnetite",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],

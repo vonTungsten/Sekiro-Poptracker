@@ -5,7 +5,6 @@ function ashina_castle_access()
 	if has("region_locks") then
 		return has("whistle")
 		and has("prosthetic")
-		and is_collected("@AC/Ashina Castle entrance - miniboss drop/Shinobi Medicine Rank 2")
 	end
 	return has("prosthetic")
 end
@@ -45,7 +44,6 @@ end
 function svp_access()
 	return has("gun_fort_key")
 	and sv_access()
-	and is_collected("@SV/Gun Fort shrine - miniboss drop/Prayer Bead")
 end
 
 function first_invasion_access()
@@ -53,22 +51,19 @@ function first_invasion_access()
 	and has("lotus")
 	and has("shelter_stone")
 	and ashina_castle_access()
-	and is_collected("@AC/boss arena - boss drop/Memory - Genichiro")
 	and (depths_access() or senpou_access()
 	or sv_access() or has("young_bell"))
 end
 
 function hirata2_access()
-	return has("young_bell")
+	return has("fathers_bell_charm")
 	and has("hidden_temple_key")
 	and first_invasion_access()
-	and is_collected("@HE2/boss arena - boss drop/Memory - Lady Butterfly")
 end
 
 function fountainhead_access()
 	return first_invasion_access()
 	and has("branch")
-	and is_collected("@ACI/boss arena - boss drop/Memory - Great Shinobi")
 	and depths_access()
 end
 
@@ -78,8 +73,7 @@ function fountainhead2_access()
 end
 
 function second_invasion_access()
-	return fountainhead2_access() 
-	and is_collected("@FP2/Sanctuary - boss drop/Divine Dragons Tears")
+	return fountainhead2_access()
 end
 
 function has_three_prosthetics()

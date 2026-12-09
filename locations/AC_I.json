@@ -7,9 +7,7 @@
         "access_rules": [
             "$first_invasion_access"
         ],
-        "visibility_rules":  [
-            "$first_invasion_access"
-        ],
+        "visibility_rules":  [],
         "children": [
             {
                 "name": "boss arena - boss drop",
@@ -51,7 +49,8 @@
                         "map": "AC",
                         "x": 824,
                         "y": 447,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -76,7 +75,8 @@
                         "map": "AC",
                         "x": 395,
                         "y": 553,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -101,7 +101,8 @@
                         "map": "AC",
                         "x": 1072,
                         "y": 481,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -126,7 +127,8 @@
                         "map": "AC",
                         "x": 720,
                         "y": 363,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -151,7 +153,8 @@
                         "map": "AC",
                         "x": 453,
                         "y": 618,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -176,7 +179,8 @@
                         "map": "AC",
                         "x": 920,
                         "y": 654,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -201,7 +205,8 @@
                         "map": "AC",
                         "x": 905,
                         "y": 624,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -226,7 +231,8 @@
                         "map": "AC",
                         "x": 625,
                         "y": 707,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -251,7 +257,8 @@
                         "map": "AC",
                         "x": 818,
                         "y": 684,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -276,7 +283,8 @@
                         "map": "AC",
                         "x": 1178,
                         "y": 399,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -301,7 +309,8 @@
                         "map": "AC",
                         "x": 1416,
                         "y": 207,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -326,7 +335,8 @@
                         "map": "AC",
                         "x": 585,
                         "y": 586,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -357,7 +367,8 @@
                         "map": "AC",
                         "x": 570,
                         "y": 725,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -373,7 +384,7 @@
                     {
                         "name": "Yellow Gunpowder",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     },
                     {
@@ -388,7 +399,8 @@
                         "map": "AC",
                         "x": 1433,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -404,7 +416,7 @@
                     {
                         "name": "Heavy Coin Purse",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -413,7 +425,8 @@
                         "map": "AC",
                         "x": 1151,
                         "y": 695,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -438,7 +451,8 @@
                         "map": "AC",
                         "x": 475,
                         "y": 568,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             }

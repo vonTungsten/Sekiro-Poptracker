@@ -44,13 +44,13 @@
                     {
                         "name": "Truly Precious Bait",
                         "access_rules": ["$full_game,$fountainhead_access"],
-                        "visibility_rules": ["$full_game, $fountainhead_access, $missable_full_game"],
+                        "visibility_rules": ["$full_game,$missable_full_game"],
                         "item_count": 1
                     },
                     {
                         "name": "Lapis Lazuli",
                         "access_rules": ["$full_game,truly_precious_bait_h,$fountainhead_access"],
-                        "visibility_rules": ["$full_game, $fountainhead_access, $missable_full_game"],
+                        "visibility_rules": ["$full_game,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -76,7 +76,7 @@
                     {
                         "name": "Antidote Powder",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|hirata2_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1056,7 +1056,7 @@
                     {
                         "name": "Hidden Temple Key",
                         "access_rules": [],
-                        "visibility_rules": ["$missable_full_game,$invert|hirata2_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1079,7 +1079,7 @@
                     "$hirata2_access"
                 ],
                 "visibility_rules": [
-                    "$hirata2_access,$full_game"
+                    "$full_game"
                 ],
                 "sections": [
                     {
@@ -1100,7 +1100,8 @@
                         "map": "HE1",
                         "x": 1106,
                         "y": 90,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             }

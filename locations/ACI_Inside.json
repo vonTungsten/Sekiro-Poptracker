@@ -7,9 +7,7 @@
         "access_rules": [
             "$first_invasion_access"
         ],
-        "visibility_rules": [
-            "$first_invasion_access"
-        ],
+        "visibility_rules": [],
         "children": [
             {
                 "name": "Emma after eavesdropping on Kuro",
@@ -23,7 +21,7 @@
                     {
                         "name": "Tomoes Note",
                         "access_rules": [],
-                        "visibility_rules": ["$full_game,$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$full_game,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -32,7 +30,8 @@
                         "map": "AC_Inside",
                         "x": 970,
                         "y": 835,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -57,7 +56,8 @@
                         "map": "AC_Inside",
                         "x": 641,
                         "y": 900,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -82,7 +82,8 @@
                         "map": "AC_Inside",
                         "x": 239,
                         "y": 247,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -107,7 +108,8 @@
                         "map": "AC_Inside",
                         "x": 955,
                         "y": 338,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -132,7 +134,8 @@
                         "map": "AC_Inside",
                         "x": 400,
                         "y": 832,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -157,7 +160,8 @@
                         "map": "AC_Inside",
                         "x": 571,
                         "y": 789,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -188,7 +192,8 @@
                         "map": "AC_Inside",
                         "x": 1214,
                         "y": 303,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -219,7 +224,8 @@
                         "map": "AC_Inside",
                         "x": 381,
                         "y": 889,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             }

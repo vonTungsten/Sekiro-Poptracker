@@ -8,7 +8,7 @@
             "$second_invasion_access"
         ],
         "visibility_rules":  [
-            "$second_invasion_access,$full_game"
+            "$full_game"
         ],
         "children": [
             {
@@ -38,7 +38,8 @@
                         "map": "AR",
                         "x": 1358,
                         "y": 504,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -63,7 +64,8 @@
                         "map": "AR",
                         "x": 435,
                         "y": 486,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -88,7 +90,8 @@
                         "map": "AR",
                         "x": 780,
                         "y": 430,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -113,7 +116,8 @@
                         "map": "AR",
                         "x": 470,
                         "y": 440,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -138,7 +142,8 @@
                         "map": "AR",
                         "x": 435,
                         "y": 446,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             }

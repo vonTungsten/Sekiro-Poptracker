@@ -38,7 +38,8 @@
                         "map": "FP",
                         "x": 165,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -69,7 +70,8 @@
                         "map": "FP",
                         "x": 205,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -94,7 +96,8 @@
                         "map": "FP",
                         "x": 325,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -119,7 +122,8 @@
                         "map": "FP",
                         "x": 245,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -144,7 +148,8 @@
                         "map": "FP",
                         "x": 265,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -169,7 +174,8 @@
                         "map": "FP",
                         "x": 285,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -194,7 +200,8 @@
                         "map": "FP",
                         "x": 305,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -225,7 +232,8 @@
                         "map": "FP",
                         "x": 325,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -250,7 +258,8 @@
                         "map": "FP",
                         "x": 345,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -275,7 +284,8 @@
                         "map": "FP",
                         "x": 165,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -300,7 +310,8 @@
                         "map": "FP",
                         "x": 185,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -325,7 +336,8 @@
                         "map": "FP",
                         "x": 205,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -350,7 +362,8 @@
                         "map": "FP",
                         "x": 225,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -375,7 +388,8 @@
                         "map": "FP",
                         "x": 245,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -400,7 +414,8 @@
                         "map": "FP",
                         "x": 265,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -425,7 +440,8 @@
                         "map": "FP",
                         "x": 285,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -450,7 +466,8 @@
                         "map": "FP",
                         "x": 305,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -475,7 +492,8 @@
                         "map": "FP",
                         "x": 325,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -500,7 +518,8 @@
                         "map": "FP",
                         "x": 345,
                         "y": 200,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -525,7 +544,8 @@
                         "map": "FP",
                         "x": 165,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -562,7 +582,8 @@
                         "map": "FP",
                         "x": 185,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -587,7 +608,8 @@
                         "map": "FP",
                         "x": 205,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -612,7 +634,8 @@
                         "map": "FP",
                         "x": 225,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -637,7 +660,8 @@
                         "map": "FP",
                         "x": 245,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -662,7 +686,8 @@
                         "map": "FP",
                         "x": 265,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -687,7 +712,8 @@
                         "map": "FP",
                         "x": 285,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -712,7 +738,8 @@
                         "map": "FP",
                         "x": 305,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -737,7 +764,8 @@
                         "map": "FP",
                         "x": 325,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -762,7 +790,8 @@
                         "map": "FP",
                         "x": 345,
                         "y": 240,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -787,7 +816,8 @@
                         "map": "FP",
                         "x": 165,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -812,7 +842,8 @@
                         "map": "FP",
                         "x": 185,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -837,7 +868,8 @@
                         "map": "FP",
                         "x": 205,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -862,7 +894,8 @@
                         "map": "FP",
                         "x": 225,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -887,7 +920,8 @@
                         "map": "FP",
                         "x": 245,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -912,7 +946,8 @@
                         "map": "FP",
                         "x": 265,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -937,7 +972,8 @@
                         "map": "FP",
                         "x": 285,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -962,7 +998,8 @@
                         "map": "FP",
                         "x": 305,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -987,7 +1024,8 @@
                         "map": "FP",
                         "x": 325,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1012,7 +1050,8 @@
                         "map": "FP",
                         "x": 345,
                         "y": 280,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1037,7 +1076,8 @@
                         "map": "FP",
                         "x": 165,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1062,7 +1102,8 @@
                         "map": "FP",
                         "x": 185,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1087,7 +1128,8 @@
                         "map": "FP",
                         "x": 205,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1112,7 +1154,8 @@
                         "map": "FP",
                         "x": 225,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1137,7 +1180,8 @@
                         "map": "FP",
                         "x": 245,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1162,7 +1206,8 @@
                         "map": "FP",
                         "x": 265,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1187,7 +1232,8 @@
                         "map": "FP",
                         "x": 285,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1212,7 +1258,8 @@
                         "map": "FP",
                         "x": 305,
                         "y": 320,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1243,7 +1290,8 @@
                         "map": "FP",
                         "x": 225,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             },
@@ -1268,7 +1316,8 @@
                         "map": "FP",
                         "x": 185,
                         "y": 160,
-                        "size": 10
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             }

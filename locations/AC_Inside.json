@@ -38,7 +38,7 @@
                     {
                         "name": "Sweet Rice Ball",
                         "access_rules": ["rice_for_kuro"],
-                        "visibility_rules": ["$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     },
                     {
@@ -50,13 +50,13 @@
                     {
                         "name": "Sweet Rice Ball (after incense)",
                         "access_rules": ["$fountainhead_access,rice_for_kuro"],
-                        "visibility_rules": ["$fountainhead_access,$full_game,$missable_full_game,$invert|second_invasion_access"],
+                        "visibility_rules": ["$full_game,$missable_full_game"],
                         "item_count": 1
                     },
                     {
                         "name": "Divine Grass (after incense)",
-                        "access_rules": [ "$fountainhead_access" ],
-                        "visibility_rules": ["$fountainhead_access, $full_game,$missable_full_game,$invert|second_invasion_access"],
+                        "access_rules": [ "$fountainhead_access"],
+                        "visibility_rules": [" $full_game,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -88,7 +88,7 @@
                     {
                         "name": "Secret Passage Key",
                         "access_rules": ["$second_invasion_access"],
-                        "visibility_rules": ["$second_invasion_access,$full_game"],
+                        "visibility_rules": ["$full_game"],
                         "item_count": 1
                     }
                 ],

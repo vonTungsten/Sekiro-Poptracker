@@ -8,7 +8,7 @@
             "$second_invasion_access"
         ],
         "visibility_rules": [
-            "$second_invasion_access,$full_game"
+            "$full_game"
         ],
         "children": [
             {
@@ -32,7 +32,8 @@
                         "map": "AC",
                         "x": 1152,
                         "y": 606,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -57,7 +58,8 @@
                         "map": "AC",
                         "x": 940,
                         "y": 530,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -82,7 +84,8 @@
                         "map": "AC",
                         "x": 598,
                         "y": 583,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -107,7 +110,8 @@
                         "map": "AC",
                         "x": 635,
                         "y": 660,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -132,7 +136,8 @@
                         "map": "AC",
                         "x": 610,
                         "y": 596,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -157,7 +162,8 @@
                         "map": "AC",
                         "x": 453,
                         "y": 526,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -182,7 +188,8 @@
                         "map": "AC",
                         "x": 709,
                         "y": 542,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -207,7 +214,8 @@
                         "map": "AC",
                         "x": 1367,
                         "y": 327,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             },
@@ -232,7 +240,8 @@
                         "map": "AC",
                         "x": 961,
                         "y": 648,
-                        "size": 10
+                        "size": 14,
+                        "shape": "triangle"
                     }
                 ]
             }
