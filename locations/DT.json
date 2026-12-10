@@ -14,43 +14,30 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
-                ],
-                // FIXME: Remove "setting_show_missable" and "treasure_carp_scale" rules from below; 
-                // currently included to demonstrate functionality.
-                "visibility_rules": [
-                    "setting_show_missable"
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Gourd Seed",
-                        "access_rules": [
-                            "treasure_carp_scale:2"
-                        ],
+                        "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
                         "name": "Sabimaru Memo",
-                        "access_rules": [
-                            "treasure_carp_scale:4"
-                        ],
+                        "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
                         "name": "Three-story Pagoda Memo",
-                        "access_rules": [
-                            "treasure_carp_scale:6"
-                        ],
+                        "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
                         "name": "Valley Apparitions Memo",
-                        "access_rules": [
-                            "treasure_carp_scale:8"
-                        ],
+                        "access_rules": ["$svp_access,$depths_access"],
                         "visibility_rules": [],
                         "item_count": 1
                     }
@@ -92,18 +79,18 @@
                 ]
             },
             {
-                "name": "Hanbei the Undying",
+                "name": "complete Hanbei's quest",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "mortal_blade"
                 ],
                 "sections": [
                     {
-                        "name": "Hidden Tooth (Quest Reward)",
+                        "name": "Hidden Tooth",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable"],
                         "item_count": 1
                     }
                 ],
@@ -136,9 +123,9 @@
                 "map_locations": [
                     {
                         "map": "DT",
-                        "x": 1465,
-                        "y": 2057,
-                        "size": 6,
+                        "x": 850,
+                        "y": 470,
+                        "size": 10,
                         "shape": "rect"
                     }
                 ]
@@ -180,13 +167,13 @@
                 "sections": [
                     {
                         "name": "Shinobi Esoteric Text (needs 1 skill point)",
-                        "access_rules": [],
+                        "access_rules": ["[$shinobi_text]"],
                         "visibility_rules": [],
                         "item_count": 1
                     },
                     {
                         "name": "Prosthetic Esoteric Text (needs 3 prosthetic tools)",
-                        "access_rules": [],
+                        "access_rules": ["$has_three_prosthetics"],
                         "visibility_rules": [],
                         "item_count": 1
                     }
@@ -207,13 +194,13 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Ashina Sake (heal Sculptors Dragonrot)",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -224,6 +211,32 @@
                         "y": 558,
                         "size": 10,
                         "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "Emma after eavesdropping on her",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Fathers Bell Charm",
+                        "access_rules": ["$first_invasion_access"],
+                        "visibility_rules": ["$full_game,$missable_full_game"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "DT",
+                        "x": 834,
+                        "y": 700,
+                        "size": 14,
+                        "shape": "diamond"
                     }
                 ]
             }

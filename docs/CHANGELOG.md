@@ -26,13 +26,18 @@ Releases follow semantic versioning:
     - Hide elements of the layout based on settings.
 
   ### Changed
-  -
+  - Added support for Sekiro APWorld 1.1.0
+	- Updated locations / items to reflect the new APWorld
+	- Changed existing settings / layouts / trackers to reflect new logic
+	- Fixed location_mapping not lining up with locations.json
+	- Added access/visibility rules to all regions (including adding helper functions in logic.lua)
 
   ### Fixed
   -
 
   ### Removed
-  -
+  - Obsolete image and location files
+  - Unused pack builder remnants
 
 </details>
 

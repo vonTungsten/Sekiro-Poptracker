@@ -1,3 +1,4 @@
+
 -- Archipelago:AddClearHandler("clear handler", onClear)
 Archipelago:AddClearHandler("clear handler", onClearHandler)
 Archipelago:AddItemHandler("item handler", onItem)
@@ -10,21 +11,21 @@ function UpdateMapsLayout()
     if not (string.find(Tracker.ActiveVariantUID, "map")) then
         return
     end
-    if Tracker:FindObjectForCode("setting_goal_option").CurrentStage == 0 then
-        Tracker:AddLayouts("layouts/maps/maps_full_game.json")
+    if Tracker:FindObjectForCode("goal_option").CurrentStage == 0 then
+        Tracker:AddLayouts("layouts/maps/full_game.json")
     else
-        Tracker:AddLayouts("layouts/maps/maps_shura.json")
+        Tracker:AddLayouts("layouts/maps/shura.json")
     end
 end
 
 function UpdateKeyItemLayout()
     local filepath = "layouts/items/item_arrays"
-    if Tracker:FindObjectForCode("setting_goal_option").CurrentStage == 0 then
+    if Tracker:FindObjectForCode("goal_option").CurrentStage == 0 then
         filepath = filepath .. "_full_game"
     else
         filepath = filepath .. "_shura"
     end
-    if Tracker:FindObjectForCode("setting_region_locks").Active then
+    if Tracker:FindObjectForCode("region_locks").Active then
         filepath = filepath .. "_ap_extras"
     end
     if Tracker:FindObjectForCode("setting_show_missable").Active then
@@ -34,7 +35,7 @@ function UpdateKeyItemLayout()
     Tracker:AddLayouts(filepath)
 end
 
-ScriptHost:AddWatchForCode("shura-vs-full-game-maps-update", "setting_goal_option", UpdateMapsLayout)
-ScriptHost:AddWatchForCode("shura-vs-full-game-item-update", "setting_goal_option", UpdateKeyItemLayout)
-ScriptHost:AddWatchForCode("ap-extras-item-update", "setting_region_locks", UpdateKeyItemLayout)
+ScriptHost:AddWatchForCode("shura-vs-full-game-maps-update", "goal_option", UpdateMapsLayout)
+ScriptHost:AddWatchForCode("shura-vs-full-game-item-update", "goal_option", UpdateKeyItemLayout)
+ScriptHost:AddWatchForCode("ap-extras-item-update", "region_locks", UpdateKeyItemLayout)
 ScriptHost:AddWatchForCode("missables-item-update", "setting_show_missable", UpdateKeyItemLayout)

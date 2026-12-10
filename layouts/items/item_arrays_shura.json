@@ -8,7 +8,7 @@
             "content": [
                 {
                     "type": "group",
-                    "header": "Shura Ending",
+                    "header":  "Vanilla",
                     "content": {
                         "type": "layout",
                         "key": "shura_item_grid_horizontal"
@@ -26,7 +26,7 @@
             "content": [
                 {
                     "type": "group",
-                    "header": "Shura Ending",
+                    "header":  "Vanilla",
                     "content": {
                         "type": "layout",
                         "key": "shura_item_grid_vertical"
@@ -42,6 +42,14 @@
             "type": "array",
             "orientation": "horizontal",
             "content": [
+                {
+                    "type": "group",
+                    "header": "Prosthetic Tools",
+                    "content": {
+                        "type": "layout",
+                        "key": "prosthetics_item_grid_horizontal"
+                    }
+                },
                 {
                     "type": "group",
                     "header": "Unlock Unmissable Locations",
@@ -60,6 +68,14 @@
             "type": "array",
             "orientation": "vertical",
             "content": [
+                {
+                    "type": "group",
+                    "header": "Prosthetic Tools",
+                    "content": {
+                        "type": "layout",
+                        "key": "prosthetics_item_grid_vertical"
+                    }
+                },
                 {
                     "type": "group",
                     "header": "Unlock Unmissable Locations",

@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "prosthetic"
         ],
         "children": [
             {
@@ -83,8 +83,8 @@
                     },
                     {
                         "name": "Oil (needs Flame Barrel)",
-                        "access_rules": ["flamebarrel"],
-                        "visibility_rules": [],
+                        "access_rules": ["flame_barrel"],
+                        "visibility_rules": ["$missable,$is_not_collected|@AO/Anayama the Peddler/Phantom Kunai"],
                         "item_count": 1
                     }
                 ],
@@ -99,7 +99,7 @@
                 ]
             },
             {
-                "name": "Gyoubu Oniwa",
+                "name": "boss arena, boss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -108,7 +108,7 @@
                 ],
                 "sections": [
                     {
-                        "name": "Memory",
+                        "name": "Memory: Gyoubu Oniwa",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
@@ -123,7 +123,7 @@
                 "map_locations": [
                     {
                         "map": "AO",
-                        "x": 275,
+                        "x": 225,
                         "y": 235,
                         "size": 10,
                         "shape": "rect"
@@ -142,7 +142,7 @@
                     {
                         "name": "Young Lords Bell Charm",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -174,7 +174,7 @@
                     {
                         "name": "Ashina Esoteric Text (Rat Quest Reward)",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_shura"],
                         "item_count": 1
                     }
                 ],
@@ -200,7 +200,7 @@
                     {
                         "name": "Snap Seed",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -226,7 +226,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -252,7 +252,7 @@
                     {
                         "name": "Ungos Sugar",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -278,7 +278,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -304,7 +304,7 @@
                     {
                         "name": "Ungos Sugar",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -330,7 +330,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -356,7 +356,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -382,15 +382,15 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AO",
-                        "x": 1088,
-                        "y": 595,
+                        "x": 1048,
+                        "y": 575,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -512,7 +512,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -661,8 +661,8 @@
                 "map_locations": [
                     {
                         "map": "AO",
-                        "x": 916,
-                        "y": 240,
+                        "x": 910,
+                        "y": 245,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -706,7 +706,7 @@
                     {
                         "name": "Ungos Sugar",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -727,6 +727,9 @@
                 "overlay_background": "#000000",
                 "access_rules": [
                     " "
+                ],
+                "visibility_rules": [
+                    "$missable_full_game"
                 ],
                 "sections": [
                     {
@@ -764,7 +767,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -790,7 +793,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -816,7 +819,7 @@
                     {
                         "name": "Akos Sugar",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -842,7 +845,7 @@
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -876,7 +879,7 @@
                     {
                         "map": "AO",
                         "x": 871,
-                        "y": 257,
+                        "y": 267,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -920,7 +923,7 @@
                     {
                         "name": "Bundled Jizo Statue",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -998,7 +1001,7 @@
                     {
                         "name": "Akos Sugar",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1024,7 +1027,7 @@
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1050,7 +1053,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1180,7 +1183,7 @@
                     {
                         "name": "Gachiins Sugar",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1206,7 +1209,7 @@
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1310,7 +1313,7 @@
                     {
                         "name": "Herb Catalogue Scrap",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1336,7 +1339,7 @@
                     {
                         "name": "Black Gunpowder",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -1351,12 +1354,12 @@
                 ]
             },
             {
-                "name": "Headless",
+                "name": "headless cave, miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[$headless_logic]"
                 ],
                 "sections": [
                     {
@@ -1403,7 +1406,7 @@
                 ]
             },
             {
-                "name": "Chained Ogre",
+                "name": "before lookout building, miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1435,7 +1438,7 @@
                 ]
             },
             {
-                "name": "General Naomori Kawarada",
+                "name": "cliff courtyard, miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1467,7 +1470,7 @@
                 ]
             },
             {
-                "name": "General Tenzen Yamauchi",
+                "name": "courtyard after lookout building, miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
@@ -1513,6 +1516,39 @@
                         "map": "AO",
                         "x": 385,
                         "y": 299,
+                        "size": 10,
+                        "shape": "rect"
+                    }
+                ]
+            },
+            {
+                "name": "room before Bell Demons Temple idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Black Gunpowder",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1244,
+                        "y": 114,
+                        "size": 10,
+                        "shape": "rect"
+                    },
+                    {
+                        "map": "ST",
+                        "x": 165,
+                        "y": 160,
                         "size": 10,
                         "shape": "rect"
                     }

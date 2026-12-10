@@ -1,282 +1,380 @@
 [
-    {
-        "_comment": "Story progress items necessary for Shura ending (i.e. always necessary)"
-    },
-    {
-        "name": "Shinobi Prosthetic",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/prosthetic_tool.png",
-        "initial_active_state": false,
-        "codes": "prosthetic_tool"
-    },
-    {
-        "name": "Young Lord's Bell Charm",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/young_bell.png",
-        "initial_active_state": false,
-        "codes": "young_bell"
-    },
-    {
-        "name": "Hidden Temple Key",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/hidden_temple_key.png",
-        "initial_active_state": false,
-        "codes": "hidden_temple_key"
-    },
-    {
-        "name": "Gun Fort Shrine Key",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/gun_fort_key.png",
-        "initial_active_state": false,
-        "codes": "gun_fort_key"
-    },
-    {
-        "name": "Mortal Blade",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/mortal_blade.png",
-        "initial_active_state": false,
-        "codes": "mortal_blade"
-    },
-    {
-        "name": "Lotus of the Palace",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/lotus.png",
-        "initial_active_state": false,
-        "codes": "lotus"
-    },
-    {
-        "name": "Shelter Stone",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/shelter_stone.png",
-        "initial_active_state": false,
-        "codes": "shelter_stone"
-    },
-    {
-        "name": "Mibu Breathing Technique",
-        "type": "toggle",
-        "img": "images/items/story_progress/shura/mibu_breathing.png",
-        "initial_active_state": false,
-        "codes": "mibu_breathing"
-    },
-    {
-        "_comment": "Story progress items necessary for non-Shura endings"
-    },
-    {
-        "name": "Aromatic Branch",
-        "type": "toggle",
-        "img": "images/items/story_progress/full_game/branch.png",
-        "initial_active_state": false,
-        "codes": "branch"
-    },
-    {
-        "name": "Father's Bell Charm",
-        "type": "toggle",
-        "img": "images/items/story_progress/full_game/fathers_bell_charm.png",
-        "initial_active_state": false,
-        "codes": "fathers_bell_charm"
-    },
-    {
-        "name": "Secret Passage Key",
-        "type": "toggle",
-        "img": "images/items/story_progress/full_game/secret_passage_key.png",
-        "initial_active_state": false,
-        "codes": "secret_passage_key"
-    },
-    {
-        "name": "Divine Dragon's Tears",
-        "type": "toggle",
-        "img": "images/items/story_progress/full_game/dragon_tears.png",
-        "initial_active_state": false,
-        "codes": "dragon_tears"
-    },
-    {
-        "_comment": "Apworld 'Additional Progression Blockers'"
-    },
-    {
-        "name": "Ashina Requisitions Whistle",
-        "type": "toggle",
-        "img": "images/items/story_progress/ap_extras/whistle.png",
-        "initial_active_state": false,
-        "codes": "whistle"
-    },
-    {
-        "name": "Abandoned Dungeon Key",
-        "type": "toggle",
-        "img": "images/items/story_progress/ap_extras/dungeon_key.png",
-        "initial_active_state": false,
-        "codes": "dungeon_key"
-    },
-    {
-        "name": "Senpou Temple Key",
-        "type": "toggle",
-        "img": "images/items/story_progress/ap_extras/senpou_key.png",
-        "initial_active_state": false,
-        "codes": "senpou_key"
-    },
-    {
-        "name": "Ashina Depths Key",
-        "type": "toggle",
-        "img": "images/items/story_progress/ap_extras/depths_key.png",
-        "initial_active_state": false,
-        "codes": "depths_key"
-    },
-    {
-        "name": "Bell of Dispelling",
-        "type": "toggle",
-        "img": "images/items/story_progress/ap_extras/disbell.png",
-        "initial_active_state": false,
-        "codes": "disbell"
-    },
-    {
-        "_comment": "Extra items that lead to unmissable, non-story checks"
-    },
-    {
-        "name": "Gatehouse Key",
-        "type": "toggle",
-        "img": "images/items/other_checks/unmissable/gatehouse_key.png",
-        "initial_active_state": false,
-        "codes": "gatehouse_key"
-    },
-    {
-        "name": "Puppeteer Ninjutsu",
-        "type": "toggle",
-        "img": "images/items/other_checks/unmissable/puppeteer.png",
-        "initial_active_state": false,
-        "codes": "puppeteer"
-    },
-    {
-        "name": "Mist Raven's Feathers",
-        "type": "toggle",
-        "img": "images/items/other_checks/unmissable/mist_raven_feathers.png",
-        "initial_active_state": false,
-        "codes": "mist_raven_feathers"
-    },
-    {
-        "name": "Slender Finger",
-        "type": "toggle",
-        "img": "images/items/other_checks/unmissable/slender_finger.png",
-        "initial_active_state": false,
-        "codes": "slender_finger"
-    },
-    {
-        "name": "Water of the Palace",
-        "type": "toggle",
-        "img": "images/items/other_checks/unmissable/water_of_the_palace.png",
-        "initial_active_state": false,
-        "codes": "water_of_the_palace"
-    },
-    {
-        "name": "Precious Bait",
-        "type": "consumable",
-        "img": "images/items/other_checks/unmissable/precious_bait.png",
-        "initial_quantity": 0,
-        "max_quantity": 5,
-        "increment": 1,
-        "overlay_background": "#000000",
-        "codes": "precious_bait"
-    },
-    {
-        "name": "Treasure Carp Scale",
-        "type": "consumable",
-        "img": "images/items/other_checks/unmissable/treasure_carp_scale.png",
-        "initial_quantity": 0,
-        "max_quantity": 40,
-        "increment": 1,
-        "overlay_background": "#000000",
-        "codes": "treasure_carp_scale"
-    },
-    {
-        "_comment": "Extra items that lead to missable, non-story checks"
-    },
-    {
-        "name": "Persimmon",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/persimmon.png",
-        "initial_active_state": false,
-        "codes": "persimmon"
-    },
-    {
-        "name": "Taro Persimmon",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/taro_persimmon.png",
-        "initial_active_state": false,
-        "codes": "taro_persimmon"
-    },
-    {
-        "name": "Holy Chapter: Infested",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/holy_chapter_infested.png",
-        "initial_active_state": false,
-        "codes": "holy_chapter_infested"
-    },
-    {
-        "name": "Fresh Serpent Viscera",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/fresh_viscera.png",
-        "initial_active_state": false,
-        "codes": "fresh_viscera"
-    },
-    {
-        "name": "Dried Serpent Viscera",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/dried_viscera.png",
-        "initial_active_state": false,
-        "codes": "dried_viscera"
-    },
-    {
-        "name": "Great White Whisker",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/whisker.png",
-        "initial_active_state": false,
-        "codes": "whisker"
-    },
-    {
-        "name": "Truly Precious Bait (Harunaga)",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/truly_precious_bait_h.png",
-        "initial_active_state": false,
-        "codes": "truly_precious_bait_h"
-    },
-    {
-        "name": "Truly Precious Bait (Koremori)",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/truly_precious_bait_k.png",
-        "initial_active_state": false,
-        "codes": "truly_precious_bait_k"
-    },
-    {
-        "name": "Rice for Kuro",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/rice_for_kuro.png",
-        "initial_active_state": false,
-        "codes": "rice_for_kuro"
-    },
-    {
-        "name": "Red Carp Eyes",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/red_carp_eyes.png",
-        "initial_active_state": false,
-        "codes": "red_carp_eyes"
-    },
-    {
-        "name": "White Pinwheel",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/white_pinwheel.png",
-        "initial_active_state": false,
-        "codes": "white_pinwheel"
-    },
-    {
-        "name": "Large Fan",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/large_fan.png",
-        "initial_active_state": false,
-        "codes": "large_fan"
-    },
-    {
-        "name": "Ashina Esoteric Text",
-        "type": "toggle",
-        "img": "images/items/other_checks/missable/ashina_eso_text.png",
-        "initial_active_state": false,
-        "codes": "ashina_eso_text"
-    }
+  {
+    "_comment": "Story progress items necessary for Shura ending (i.e. always necessary)"
+  },
+  {
+    "name": "Shinobi Prosthetic",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/prosthetic_tool.png",
+    "initial_active_state": false,
+    "codes": "prosthetic"
+  },
+  {
+    "name": "Young Lord's Bell Charm",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/young_bell.png",
+    "initial_active_state": false,
+    "codes": "young_bell"
+  },
+  {
+    "name": "Hidden Temple Key",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/hidden_temple_key.png",
+    "initial_active_state": false,
+    "codes": "hidden_temple_key"
+  },
+  {
+    "name": "Gun Fort Shrine Key",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/gun_fort_key.png",
+    "initial_active_state": false,
+    "codes": "gun_fort_key"
+  },
+  {
+    "name": "Mortal Blade",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/mortal_blade.png",
+    "initial_active_state": false,
+    "codes": "mortal_blade"
+  },
+  {
+    "name": "Lotus of the Palace",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/lotus.png",
+    "initial_active_state": false,
+    "codes": "lotus"
+  },
+  {
+    "name": "Shelter Stone",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/shelter_stone.png",
+    "initial_active_state": false,
+    "codes": "shelter_stone"
+  },
+  {
+    "_comment": "Story progress items necessary for non-Shura endings"
+  },
+  {
+    "name": "Aromatic Branch",
+    "type": "toggle",
+    "img": "images/items/story_progress/full_game/branch.png",
+    "initial_active_state": false,
+    "codes": "branch"
+  },
+  {
+    "name": "Father's Bell Charm",
+    "type": "toggle",
+    "img": "images/items/story_progress/full_game/fathers_bell_charm.png",
+    "initial_active_state": false,
+    "codes": "fathers_bell_charm"
+  },
+  {
+    "name": "Mibu Breathing Technique",
+    "type": "toggle",
+    "img": "images/items/story_progress/shura/mibu_breathing.png",
+    "initial_active_state": false,
+    "codes": "mibu_breathing"
+  },
+  {
+    "name": "Divine Dragon's Tears",
+    "type": "toggle",
+    "img": "images/items/story_progress/full_game/dragon_tears.png",
+    "initial_active_state": false,
+    "codes": "dragon_tears"
+  },
+  {
+    "name": "Secret Passage Key",
+    "type": "toggle",
+    "img": "images/items/story_progress/full_game/secret_passage_key.png",
+    "initial_active_state": false,
+    "codes": "secret_passage_key"
+  },
+  {
+    "_comment": "Apworld 'Additional Progression Blockers'"
+  },
+  {
+    "name": "Ashina Requisitions Whistle",
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/whistle.png",
+    "initial_active_state": false,
+    "codes": "whistle"
+  },
+  {
+    "name": "Abandoned Dungeon Key",
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/dungeon_key.png",
+    "initial_active_state": false,
+    "codes": "dungeon_key"
+  },
+  {
+    "name": "Senpou Temple Key",
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/senpou_key.png",
+    "initial_active_state": false,
+    "codes": "senpou_key"
+  },
+  {
+    "name": "Ashina Depths Key",
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/depths_key.png",
+    "initial_active_state": false,
+    "codes": "depths_key"
+  },
+  {
+    "name": "Bell of Dispelling",
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/disbell.png",
+    "initial_active_state": false,
+    "codes": "disbell"
+  },
+  {
+    "_comment": "Prosthetic tool unlocks"
+  },
+  {
+    "name": "Shuriken Wheel",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/shuriken.png",
+    "initial_active_state": false,
+    "codes": "shuriken"
+  },
+  {
+    "name": "Robert's Firecrackers",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/firecrackers.png",
+    "initial_active_state": false,
+    "codes": "firecrackers"
+  },
+  {
+    "name": "Flame Barrel",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/flame_barrel.png",
+    "initial_active_state": false,
+    "codes": "flame_barrel"
+  },
+  {
+    "name": "Shinobi Axe of the Monkey",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/shinobi_axe.png",
+    "initial_active_state": false,
+    "codes": "shinobi_axe"
+  },
+  {
+    "name": "Mist Raven's Feathers",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/mist_raven_feathers.png",
+    "initial_active_state": false,
+    "codes": "mist_raven_feathers"
+  },
+  {
+    "name": "Gyoubu's Broken Horn",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/broken_horn.png",
+    "initial_active_state": false,
+    "codes": "broken_horn"
+  },
+  {
+    "name": "Sabimaru",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/sabimaru.png",
+    "initial_active_state": false,
+    "codes": "sabimaru"
+  },
+  {
+    "name": "Iron Fortress",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/iron_fortress.png",
+    "initial_active_state": false,
+    "codes": "iron_fortress"
+  },
+  {
+    "name": "Large Fan",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/large_fan.png",
+    "initial_active_state": false,
+    "codes": "large_fan"
+  },
+  {
+    "name": "Slender Finger",
+    "type": "toggle",
+    "img": "images/items/other_checks/prosthetics/slender_finger.png",
+    "initial_active_state": false,
+    "codes": "slender_finger"
+  },
+  {
+    "_comment": "Extra items that lead to unmissable, non-story checks"
+  },
+  {
+    "name": "Gatehouse Key",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/gatehouse_key.png",
+    "initial_active_state": false,
+    "codes": "gatehouse_key"
+  },
+  {
+    "name": "Puppeteer Ninjutsu",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/puppeteer.png",
+    "initial_active_state": false,
+    "codes": "puppeteer"
+  },
+  {
+    "name": "Water of the Palace",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/water_of_the_palace.png",
+    "initial_active_state": false,
+    "codes": "water_of_the_palace"
+  },
+  {
+    "name": "Precious Bait",
+    "type": "consumable",
+    "img": "images/items/other_checks/unmissable/precious_bait.png",
+    "initial_quantity": 0,
+    "max_quantity": 2,
+    "increment": 1,
+    "overlay_background": "#000000",
+    "codes": "precious_bait"
+  },
+  {
+    "name": "Treasure Carp Scale",
+    "type": "consumable",
+    "img": "images/items/other_checks/unmissable/treasure_carp_scale.png",
+    "initial_quantity": 0,
+    "max_quantity": 40,
+    "increment": 1,
+    "overlay_background": "#000000",
+    "codes": "treasure_carp_scale"
+  },
+  {
+    "name": "Dragon's Tally Board",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/dragons_tally_board.png",
+    "initial_active_state": false,
+    "codes": "dragons_tally_board"
+  },
+  {
+    "name": "High Monk",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/high_monk.png",
+    "initial_active_state": false,
+    "codes": "high_monk"
+  },
+  {
+    "name": "Living Force",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/living_force.png",
+    "initial_active_state": false,
+    "codes": "living_force"
+  },
+  {
+    "name": "Ashina Cross",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/ashina_cross.png",
+    "initial_active_state": false,
+    "codes": "ashina_cross"
+  },
+  {
+    "name": "Shadowrush",
+    "type": "toggle",
+    "img": "images/items/other_checks/unmissable/shadowrush.png",
+    "initial_active_state": false,
+    "codes": "shadowrush"
+  },
+  {
+    "_comment": "Extra items that lead to missable, non-story checks"
+  },
+  {
+    "name": "Persimmon",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/persimmon.png",
+    "initial_active_state": false,
+    "codes": "persimmon"
+  },
+  {
+    "name": "Holy Chapter: Infested",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/holy_chapter_infested.png",
+    "initial_active_state": false,
+    "codes": "holy_chapter_infested"
+  },
+  {
+    "name": "Rice for Kuro",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/rice_for_kuro.png",
+    "initial_active_state": false,
+    "codes": "rice_for_kuro"
+  },
+  {
+    "name": "Holy Chapter: Dragon's Return",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/holy_chapter_dragons_return.png",
+    "initial_active_state": false,
+    "codes": "holy_chapter_dragons_return"
+  },
+  {
+    "name": "Fresh Serpent Viscera",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/fresh_viscera.png",
+    "initial_active_state": false,
+    "codes": "fresh_viscera"
+  },
+  {
+    "name": "Dried Serpent Viscera",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/dried_viscera.png",
+    "initial_active_state": false,
+    "codes": "dried_viscera"
+  },
+  {
+    "name": "Great White Whisker",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/whisker.png",
+    "initial_active_state": false,
+    "codes": "whisker"
+  },
+  {
+    "name": "Red and White Pinwheel",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/red_and_white_pinwheel.png",
+    "initial_active_state": false,
+    "codes": "red_and_white_pinwheel"
+  },
+  {
+    "name": "White Pinwheel",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/white_pinwheel.png",
+    "initial_active_state": false,
+    "codes": "white_pinwheel"
+  },
+  {
+    "name": "Red Carp Eyes",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/red_carp_eyes.png",
+    "initial_active_state": false,
+    "codes": "red_carp_eyes"
+  },
+  {
+    "name": "Truly Precious Bait (Koremori)",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/truly_precious_bait_k.png",
+    "initial_active_state": false,
+    "codes": "truly_precious_bait_k"
+  },
+  {
+    "name": "Truly Precious Bait (Harunaga)",
+    "type": "toggle",
+    "img": "images/items/other_checks/missable/truly_precious_bait_h.png",
+    "initial_active_state": false,
+    "codes": "truly_precious_bait_h"
+  },
+  {
+    "_comment": "Other. TODO: Work out what 'update' is and if we actually need it."
+  },
+  {
+    "name": "update",
+    "type": "toggle",
+    "img": "images/items/update.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "update"
+  }
 ]
