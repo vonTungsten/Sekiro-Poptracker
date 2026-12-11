@@ -1,0 +1,461 @@
+[
+    {
+        "name": "ACI",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "$first_invasion_access"
+        ],
+        "visibility_rules":  [],
+        "children": [
+            {
+                "name": "boss arena - boss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Aromatic Branch",
+                        "access_rules": [],
+                        "visibility_rules": ["$full_game"],
+                        "item_count": 1
+                    },
+                                        {
+                        "name": "Memory - Great Shinobi",
+                        "access_rules": [],
+                        "visibility_rules": ["$full_game"],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "One Mind",
+                        "access_rules": [],
+                        "visibility_rules": ["$shura"],
+                        "item_count": 1
+                    },
+                                        {
+                        "name": "Memory - Isshin Ashina",
+                        "access_rules": [],
+                        "visibility_rules": ["$shura"],
+                        "item_count": 1
+                    }
+
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 824,
+                        "y": 447,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "end of bridge from AD",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 395,
+                        "y": 553,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "lake, bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ceramic Shard",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 1072,
+                        "y": 481,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "secluded courtyard",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Antidote Powder",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 720,
+                        "y": 363,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "moat below Ashina Castle idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yasharikus Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 453,
+                        "y": 618,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Isshins watchtower, balcony",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 920,
+                        "y": 654,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Isshins watchtower, chest",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Black Scroll",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 905,
+                        "y": 624,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "rooftop path, towards outskirts",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 625,
+                        "y": 707,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "rooftop path, last roof",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Scrap Magnetite",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 818,
+                        "y": 684,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "gate from lake to serpent shrine",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yasharikus Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 1178,
+                        "y": 399,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "serpent shrine, corpse",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Dragons Blood Droplet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 1416,
+                        "y": 207,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "main stairway",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Oil",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 585,
+                        "y": 586,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "courtyard far right from Ashina Castle idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Oil",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Black Gunpowder",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 570,
+                        "y": 725,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "serpent shrine, miniboss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yellow Gunpowder",
+                        "access_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 1433,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "old grave, broken bridge, enemy drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Heavy Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 1151,
+                        "y": 695,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, by Ashina Castle idol, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC",
+                        "x": 475,
+                        "y": 568,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ]
+    }
+]

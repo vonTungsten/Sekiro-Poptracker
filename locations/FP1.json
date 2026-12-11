@@ -1,0 +1,1326 @@
+[
+    {
+        "name": "FP1",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "$fountainhead_access"
+        ],
+        "visibility_rules": [
+            "$full_game"
+        ],
+        "children": [
+            {
+                "name": "Pot Noble Koremori",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                         "name": "Mask Fragment: Left",
+                         "access_rules": ["treasure_carp_scale:28"],
+                         "visibility_rules": [],
+                         "item_count": 1
+                    },
+                    {
+                        "name": "Dragons Blood Droplet",
+                        "access_rules": ["treasure_carp_scale:16"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Vermilion Bridge, boss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Memory: True Monk",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                                        {
+                        "name": "Dragons Tally Board",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Pot Noble Koremori after 9 scales",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Truly Precious Bait",
+                        "access_rules": ["treasure_carp_scale:28"],
+                        "visibility_rules": ["$missable_full_game"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "first building after descent from Vermilion Bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Balloon of Soul",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "log left of first building",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "second building backside, room under overhang",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Balloon of Wealth",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "courtyard, behind bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Eel Liver",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "courtyard, middle between trees",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ungos Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Heavy Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "courtyard, tree left of door to idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yasharikus Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, dive in left corner before exit #1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, room with old woman",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Bite Down",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, dive in left corner before exit #2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, central open area under tree",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, tree outside window at first enemy",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Akos Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, first house on left",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Eel Liver",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, far left corner",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Divine Confetti",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, first left house dead end",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yellow Gunpowder",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, room with chest",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, chest in room across water",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Divine Grass",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 200,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "behind pagoda at Flower Viewing Stage idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Divine Confetti",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "beside Mibu Manor, 3-item group",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Yasharikus Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Bulging Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "beside Mibu Manor, along wall",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, building across from bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Balloon of Soul",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, underneath first platform",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Balloon of Soul",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, below platforms at water intersection",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ceramic Shard",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "roof of submerged building near Mibu Manor",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, giant tree base, front",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, giant tree base, left",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Heavy Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "behind waterfall miniboss",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Bundled Jizo Statue",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, end of small stream left",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Eel Liver",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "by three enemies near waterfall miniboss #1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Possession Balloon",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "by three enemies near waterfall miniboss #2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Possession Balloon",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, left before stairs to Palace Grounds",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, left-most high roof",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Gokans Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "near Pot Noble Koremori",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Divine Confetti",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "lower branch near Great Sakura miniboss",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Bulging Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, dive in left corner before exit #3",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "courtyard, inside left building",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "inside building in middle of lake",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 280,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Vermilion Bridge, behind collapsed strawman",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "first bridge into water",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lump of Grave Wax",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, booth in house with rafters",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lump of Grave Wax",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "nearly submerged house roof in lake",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lump of Grave Wax",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Mibu Manor, dive in left corner before exit, chest",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "mibu_breathing"
+                ],
+                "sections": [
+                    {
+                        "name": "Water of the Palace",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "birds nest on wall before courtyard",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ceramic Shard",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "past bridge, at waterfall, miniboss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lapis Lazuli",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "before Great Sakura idol, enemy drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Dragonspring Sake",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "beside Mibu Manor, miniboss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "A Beasts Karma",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Great Sakura, miniboss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 160,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ]
+    }
+]

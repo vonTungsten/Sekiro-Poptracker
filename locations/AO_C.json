@@ -1,0 +1,516 @@
+[
+    {
+        "name": "AOC",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "$second_invasion_access"
+        ],
+        "visibility_rules":  [
+            "$full_game"
+        ],
+        "children": [
+            {
+                "name": "Anayama the Peddler",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "red_and_white_pinwheel"
+                ],
+                "sections": [
+                    {
+                        "name": "Promissory Note",
+                        "access_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1120,
+                        "y": 413,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "Flames of Hatred, boss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lapis Lazuli",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Memory: Hatred Demon",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 275,
+                        "y": 235,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "near headless warning sign",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 900,
+                        "y": 116,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "top of tower near Stairway idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1070,
+                        "y": 323,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "gate before stairs to Inosukes house",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1227,
+                        "y": 557,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "explosive crates after lookout building",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Fulminated Mercury",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 890,
+                        "y": 289,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "explosive crates at tower near destroyed house",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Fulminated Mercury",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1260,
+                        "y": 723,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "stairs leading to Tengu tower",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lump of Grave Wax",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 359,
+                        "y": 251,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "base of second tower on cliffside",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lump of Grave Wax",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1234,
+                        "y": 773,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "after crossing rebuilt bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ministry Dousing Powder",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 737,
+                        "y": 180,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "lookout building, middle room",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Gachiins Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 882,
+                        "y": 254,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "lookout building, left room",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Heavy Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 920,
+                        "y": 230,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "left from base of tower near Stairway idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1080,
+                        "y": 320,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "base of tower near Stairway idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Fistful of Ash",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1070,
+                        "y": 338,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "behind Anayamas first shop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Gachiins Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1150,
+                        "y": 405,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "explosive crates after Inosukes house",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ministry Dousing Powder",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1285,
+                        "y": 696,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "destroyed house, second floor",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 1250,
+                        "y": 698,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "inside Tengu tower, ground floor",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Dragons Blood Droplet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 360,
+                        "y": 310,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "courtyard before lookout building, miniboss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AO",
+                        "x": 845,
+                        "y": 270,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            }
+        ]
+    }
+]

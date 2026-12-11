@@ -1,0 +1,938 @@
+[
+    {
+        "name": "FP2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "$fountainhead2_access"
+        ],
+        "visibility_rules": [
+            "$full_game"
+        ],
+        "children": [
+            {
+                "name": "Sanctuary - boss drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Divine Dragons Tears",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Memory - Divine Dragon",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Feeding Grounds, feed Great Carp once",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": ["precious_bait","$has_any_precious_bait"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Feeding Grounds, feed Great Carp twice",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": ["precious_bait:2,$has_any_precious_bait","whisker,$has_any_precious_bait"],
+                        "visibility_rules": ["$missable_full_game"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 520,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Feeding Grounds, Attendant for Great White Whisker",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "whisker,$svp_access,$has_any_precious_bait"
+                ],
+                "sections": [
+                    {
+                        "name": "Divine Grass",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Koremoris pot after Truly Precious Bait",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    "truly_precious_bait_k"
+                ],
+                "sections": [
+                    {
+                        "name": "Lapis Lazuli",
+                        "access_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 520,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, near Pot Noble Koremori",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Scrap Magnetite",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, right of demolished bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Red Lump",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, below Feeding Grounds",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Precious Bait",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, entrance to Great Carp ravine",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ceramic Shard",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, inside house along right wall #1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, inside house along right wall #2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, inside house along right wall #3",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, building beneath Great Sakura miniboss",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Precious Bait",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, giant skeleton near headless #1",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, giant skeleton near headless #2",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, log near headless",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Precious Bait",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, near bottom of Great Carp ravine",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, further bottom of Great Carp ravine",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Palace Grounds, pool of water",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Mibu Balloon of Soul",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "left of Sanctuary idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Dragons Blood Droplet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 440,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Feeding Grounds, bridge",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Heavy Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, building overlooking headless",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Light Coin Purse",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, building with Old Woman on roof",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Lump of Grave Wax",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Feeding Grounds, behind building in back corner",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Akos Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 225,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Feeding Grounds, up stairs from idol",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Ungos Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, headless drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yasharikus Spiritfall",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 265,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, further out from first bridge, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 285,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, near first bridge, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 305,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, beneath Feeding Grounds, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 325,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, right wall before building, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 345,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, near first house of area, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 165,
+                        "y": 520,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, under Sakura Branch, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 185,
+                        "y": 520,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, middle of the lake, Carp drop",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Treasure Carp Scale",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 520,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Palace Grounds, chest",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Gourd Seed",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 205,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "underwater, chest near giant fish skeleton",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "FP",
+                        "x": 245,
+                        "y": 400,
+                        "size": 14,
+                        "shape": "diamond"
+                    }
+                ]
+            }
+        ]
+    }
+]

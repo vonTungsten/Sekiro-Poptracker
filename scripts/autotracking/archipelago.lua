@@ -1,6 +1,7 @@
 
 require("scripts/autotracking/item_mapping")
 require("scripts/autotracking/location_mapping")
+require("scripts/autotracking/settings_mapping")
 
 CUR_INDEX = -1
 --SLOT_DATA = nil
@@ -93,6 +94,61 @@ function ForceUpdate()
     update.Active = not update.Active
 end
 
+-- Auto tabbing ---------------------------------------------------
+-- Left: first part of the location path ("@Area/Location/Section").
+-- Right: map tabs to open. Must match the layout titles exactly.
+TAB_MAP = {
+    ["AR"] = { "Ashina Reservoir" },
+    ["ARC"] = { "Ashina Reservoir" },
+    ["DT"] = { "Dilapidated Temple" },
+    ["AO"] = { "Ashina Outskirts" },
+    ["AOC"] = { "Ashina Outskirts" },
+    ["AC"] = { "Ashina Castle" },
+    ["ACI"] = { "Ashina Castle" },
+    ["ACC"] = { "Ashina Castle" },
+    ["AC_Inside"] = { "Inside Ashina Castle" },
+    ["ACI_Inside"] = { "Inside Ashina Castle" },
+    ["ACC_Inside"] = { "Inside Ashina Castle" },
+    ["HE1"] = { "Hirata Estate (Dragonspring)" },
+    ["HE2"] = { "Hirata Estate (Estate)" },
+    ["AD"] = { "Abandoned Dungeon" },
+    ["ST"] = { "Senpou Temple" },
+    ["SV"] = { "Sunken Valley" },
+    ["SVP"] = { "Sunken Valley Passage" },
+    ["PP"] = { "Poison Pool" },
+    ["HF"] = { "Hidden Forest" },
+    ["MV"] = { "Mibu Village" },
+    ["FP1"] = { "Fountainhead Palace" },
+    ["FP2"] = { "Fountainhead Palace" },
+}
+
+-- locations that were already checked when we connected
+ALREADY_CHECKED = {}
+
+function RememberCheckedLocations()
+    ALREADY_CHECKED = {}
+    for _, id in pairs(Archipelago.CheckedLocations or {}) do
+        ALREADY_CHECKED[id] = true
+    end
+end
+
+function AutoTab(location_id)
+    if ALREADY_CHECKED[location_id] then
+        return
+    end
+
+    local location = LOCATION_MAPPING[location_id][1]
+    local area = location:match("^@([^/]+)/")
+    local tabs = area and TAB_MAP[area]
+    if not tabs then
+        return
+    end
+
+    for _, title in ipairs(tabs) do
+        Tracker:UiHint("ActivateTab", title)
+    end
+end
+
 function onClearHandler(slot_data)
     local clear_timer = os.clock()
     
@@ -180,6 +236,7 @@ function onClear(slot_data)
     -- repeat that here for every cache-storage item you create just to be save
     
     preOnClear()
+    RememberCheckedLocations()
     
     ScriptHost:RemoveWatchForCode("StateChanged")
     ScriptHost:RemoveOnLocationSectionHandler("location_section_change_handler")
@@ -229,13 +286,22 @@ function onClear(slot_data)
             end
         end
     end
+    SLOT_DATA = slot_data
+    SD_OPTIONS = SLOT_DATA['options']
+
+    -- Check multiworld for settings
+    Tracker:FindObjectForCode("goal_option").CurrentStage = SD_OPTIONS['goal_option']
+    Tracker:FindObjectForCode("region_locks").Active = SD_OPTIONS['additional_region_locks'] == 1
+    Tracker:FindObjectForCode("replace_esoteric_texts_with_skills").Active = SD_OPTIONS['replace_esoteric_texts_with_skills'] == 1
+    Tracker:FindObjectForCode("enemy_randomizer").Active = SD_OPTIONS['enemy_randomizer'] == 1
+    Tracker:FindObjectForCode("randomize_bosses").Active = SD_OPTIONS['randomize_bosses'] == 1
+    Tracker:FindObjectForCode("randomize_headless").Active = SD_OPTIONS['randomize_headless'] == 1
+    Tracker:FindObjectForCode("randomize_regular_enemies").Active = SD_OPTIONS['randomize_regular_enemies'] == 1
+
+
     PLAYER_ID = Archipelago.PlayerNumber or -1
     TEAM_NUMBER = Archipelago.TeamNumber or 0
-    SLOT_DATA = slot_data
-    -- if Tracker:FindObjectForCode("autofill_settings").Active == true then
-    --     autoFill(slot_data)
-    -- end
-    -- print(PLAYER_ID, TEAM_NUMBER)
+
     if Archipelago.PlayerNumber > -1 then
         if #ALL_LOCATIONS > 0 then
             ALL_LOCATIONS = {}
@@ -301,10 +367,12 @@ end
 
 --called when a location gets cleared
 function onLocation(location_id, location_name)
+    print("Running onLocation", location_id)
     MANUAL_CHECKED = false
     local location_array = LOCATION_MAPPING[location_id]
     if not location_array or not location_array[1] then
         print(string.format("onLocation: could not find location mapping for id %s", location_id))
+	MANUAL_CHECKED = true
         return
     end
 
@@ -322,6 +390,7 @@ function onLocation(location_id, location_name)
         end
     end
     MANUAL_CHECKED = true
+    AutoTab(location_id)
 end
 
 -- this Autofill function is meant as an example on how to do the reading from slotdata and mapping the values to 

@@ -1,0 +1,72 @@
+{
+    "settings_popup": {
+        "background": "#000000",
+        "type": "array",
+        "margin": 5,
+        "content": [
+            {
+                "type": "group",
+                "header": "APWorld Settings",
+                "dock": "bottom",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_size": "5, 5",
+                        "item_margin": "2, 2",
+                        "item_h_alignment": "center",
+                        "h_alignment": "left",
+                        "rows": [
+                            [
+                                "goal_option",
+                                "region_locks",
+                                "replace_esoteric_texts_with_skills",
+                                "enemy_randomizer"
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "group",
+                "header": "Enemy Randomizer Settings",
+                "dock": "bottom",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_size": "5, 5",
+                        "item_margin": "2, 2",
+                        "item_h_alignment": "center",
+                        "h_alignment": "left",
+                        "rows": [
+                            [
+                                "randomize_bosses",
+                                "randomize_minibosses",
+                                "randomize_headless",
+                                "randomize_regular_enemies"
+                            ]
+                        ]
+                    }
+                ]
+            },
+            {
+                "type": "group",
+                "header": "PopTracker Settings",
+                "dock": "bottom",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_size": "5, 5",
+                        "item_margin": "2, 2",
+                        "item_h_alignment": "center",
+                        "h_alignment": "left",
+                        "rows": [
+                            [
+                                "setting_show_missable"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
