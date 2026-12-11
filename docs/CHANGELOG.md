@@ -25,12 +25,16 @@ Releases follow semantic versioning:
     - Added vertical and horizontal layouts, with and without maps.
     - Hide elements of the layout based on settings.
 
+  - Maps:
+    - ST map
+
   ### Changed
   - Added support for Sekiro APWorld 1.1.0
 	- Updated locations / items to reflect the new APWorld
 	- Changed existing settings / layouts / trackers to reflect new logic
 	- Fixed location_mapping not lining up with locations.json
 	- Added access/visibility rules to all regions (including adding helper functions in logic.lua)
+  - Changed shapes of location marker to differentiate the checks accessible by invasion state
 
   ### Fixed
   -

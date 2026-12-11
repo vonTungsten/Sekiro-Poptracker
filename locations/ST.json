@@ -27,9 +27,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 160,
-                        "size": 10,
+                        "x": 973,
+                        "y": 765,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -53,9 +53,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 160,
-                        "size": 10,
+                        "x": 627,
+                        "y": 127,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -79,9 +79,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 160,
-                        "size": 10,
+                        "x": 1158,
+                        "y": 572,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -111,9 +111,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 160,
-                        "size": 10,
+                        "x": 555,
+                        "y": 368,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -143,9 +143,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 160,
-                        "size": 10,
+                        "x": 664,
+                        "y": 692,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -169,9 +169,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 160,
-                        "size": 10,
+                        "x": 681,
+                        "y": 506,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -201,9 +201,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 160,
-                        "size": 10,
+                        "x": 622,
+                        "y": 902,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -227,9 +227,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 160,
-                        "size": 10,
+                        "x": 730,
+                        "y": 932,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -253,9 +253,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 200,
-                        "size": 10,
+                        "x": 1276,
+                        "y": 349,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -279,9 +279,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 200,
-                        "size": 10,
+                        "x": 948,
+                        "y": 550,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -305,9 +305,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 200,
-                        "size": 10,
+                        "x": 1106,
+                        "y": 655,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -331,9 +331,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 200,
-                        "size": 10,
+                        "x": 670,
+                        "y": 579,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -363,9 +363,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 200,
-                        "size": 10,
+                        "x": 660,
+                        "y": 344,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -389,9 +389,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 200,
-                        "size": 10,
+                        "x": 629,
+                        "y": 527,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -415,9 +415,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 200,
-                        "size": 10,
+                        "x": 849,
+                        "y": 520,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -441,9 +441,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 200,
-                        "size": 10,
+                        "x": 858,
+                        "y": 506,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -467,9 +467,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 200,
-                        "size": 10,
+                        "x": 844,
+                        "y": 345,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -499,9 +499,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 240,
-                        "size": 10,
+                        "x": 1113,
+                        "y": 541,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -525,9 +525,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 240,
-                        "size": 10,
+                        "x": 605,
+                        "y": 942,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -551,9 +551,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 240,
-                        "size": 10,
+                        "x": 1278,
+                        "y": 759,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -577,9 +577,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 240,
-                        "size": 10,
+                        "x": 449,
+                        "y": 454,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -609,9 +609,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 240,
-                        "size": 10,
+                        "x": 1259,
+                        "y": 684,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -635,9 +635,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 240,
-                        "size": 10,
+                        "x": 715,
+                        "y": 298,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -661,9 +661,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 240,
-                        "size": 10,
+                        "x": 921,
+                        "y": 356,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -687,9 +687,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 240,
-                        "size": 10,
+                        "x": 1222,
+                        "y": 795,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -713,9 +713,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 240,
-                        "size": 10,
+                        "x": 244,
+                        "y": 567,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -739,9 +739,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 280,
-                        "size": 10,
+                        "x": 967,
+                        "y": 577,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -765,9 +765,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 280,
-                        "size": 10,
+                        "x": 757,
+                        "y": 590,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -791,9 +791,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 280,
-                        "size": 10,
+                        "x": 741,
+                        "y": 948,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -817,9 +817,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 280,
-                        "size": 10,
+                        "x": 942,
+                        "y": 741,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -843,9 +843,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 280,
-                        "size": 10,
+                        "x": 935,
+                        "y": 379,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -869,9 +869,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 280,
-                        "size": 10,
+                        "x": 1006,
+                        "y": 745,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -895,9 +895,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 280,
-                        "size": 10,
+                        "x": 872,
+                        "y": 527,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -921,9 +921,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 280,
-                        "size": 10,
+                        "x": 1037,
+                        "y": 640,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -947,9 +947,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 280,
-                        "size": 10,
+                        "x": 1126,
+                        "y": 659,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -973,9 +973,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 320,
-                        "size": 10,
+                        "x": 1003,
+                        "y": 488,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -999,9 +999,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 320,
-                        "size": 10,
+                        "x": 767,
+                        "y": 331,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1025,9 +1025,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 320,
-                        "size": 10,
+                        "x": 904,
+                        "y": 536,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1051,9 +1051,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 320,
-                        "size": 10,
+                        "x": 1035,
+                        "y": 689,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1077,9 +1077,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 320,
-                        "size": 10,
+                        "x": 1205,
+                        "y": 311,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1103,9 +1103,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 320,
-                        "size": 10,
+                        "x": 1017,
+                        "y": 618,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1129,9 +1129,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 320,
-                        "size": 10,
+                        "x": 1170,
+                        "y": 530,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1155,9 +1155,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 320,
-                        "size": 10,
+                        "x": 1087,
+                        "y": 586,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1181,9 +1181,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 320,
-                        "size": 10,
+                        "x": 688,
+                        "y": 540,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1207,9 +1207,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 360,
-                        "size": 10,
+                        "x": 1279,
+                        "y": 398,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1233,9 +1233,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 360,
-                        "size": 10,
+                        "x": 595,
+                        "y": 597,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1259,9 +1259,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 360,
-                        "size": 10,
+                        "x": 932,
+                        "y": 425,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1285,9 +1285,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 360,
-                        "size": 10,
+                        "x": 512,
+                        "y": 308,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1311,9 +1311,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 360,
-                        "size": 10,
+                        "x": 498,
+                        "y": 452,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1337,9 +1337,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 360,
-                        "size": 10,
+                        "x": 581,
+                        "y": 187,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1363,9 +1363,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 360,
-                        "size": 10,
+                        "x": 684,
+                        "y": 450,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1389,9 +1389,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 360,
-                        "size": 10,
+                        "x": 824,
+                        "y": 525,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1415,9 +1415,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 360,
-                        "size": 10,
+                        "x": 855,
+                        "y": 392,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1441,9 +1441,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 400,
-                        "size": 10,
+                        "x": 899,
+                        "y": 187,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1467,9 +1467,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 400,
-                        "size": 10,
+                        "x": 943,
+                        "y": 277,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1493,9 +1493,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 400,
-                        "size": 10,
+                        "x": 992,
+                        "y": 263,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1519,9 +1519,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 400,
-                        "size": 10,
+                        "x": 855,
+                        "y": 210,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1545,9 +1545,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 400,
-                        "size": 10,
+                        "x": 535,
+                        "y": 387,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1571,9 +1571,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 400,
-                        "size": 10,
+                        "x": 876,
+                        "y": 493,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1597,9 +1597,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 400,
-                        "size": 10,
+                        "x": 531,
+                        "y": 337,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1623,9 +1623,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 400,
-                        "size": 10,
+                        "x": 1187,
+                        "y": 570,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1649,9 +1649,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 400,
-                        "size": 10,
+                        "x": 995,
+                        "y": 682,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1675,9 +1675,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 440,
-                        "size": 10,
+                        "x": 996,
+                        "y": 707,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1701,9 +1701,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 440,
-                        "size": 10,
+                        "x": 1047,
+                        "y": 751,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1727,9 +1727,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 440,
-                        "size": 10,
+                        "x": 877,
+                        "y": 789,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1753,9 +1753,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 440,
-                        "size": 10,
+                        "x": 841,
+                        "y": 732,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1779,9 +1779,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 440,
-                        "size": 10,
+                        "x": 176,
+                        "y": 467,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1805,9 +1805,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 440,
-                        "size": 10,
+                        "x": 1091,
+                        "y": 669,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1831,9 +1831,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 440,
-                        "size": 10,
+                        "x": 1112,
+                        "y": 633,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1857,9 +1857,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 440,
-                        "size": 10,
+                        "x": 1130,
+                        "y": 455,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1883,9 +1883,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 440,
-                        "size": 10,
+                        "x": 986,
+                        "y": 552,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1909,9 +1909,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 480,
-                        "size": 10,
+                        "x": 607,
+                        "y": 441,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1935,9 +1935,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 185,
-                        "y": 480,
-                        "size": 10,
+                        "x": 858,
+                        "y": 188,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1967,9 +1967,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 205,
-                        "y": 480,
-                        "size": 10,
+                        "x": 918,
+                        "y": 419,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -1993,9 +1993,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 225,
-                        "y": 480,
-                        "size": 10,
+                        "x": 660,
+                        "y": 501,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -2019,9 +2019,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 245,
-                        "y": 480,
-                        "size": 10,
+                        "x": 696,
+                        "y": 520,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -2045,9 +2045,9 @@
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 265,
-                        "y": 480,
-                        "size": 10,
+                        "x": 267,
+                        "y": 632,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -2064,16 +2064,18 @@
                     {
                         "name": "Holy Chapter Dragons Return",
                         "access_rules": [],
-                        "visibility_rules": ["$missable"],
+                        "visibility_rules": [
+                            "$missable"
+                        ],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 285,
-                        "y": 480,
-                        "size": 10,
+                        "x": 142,
+                        "y": 533,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -2090,16 +2092,18 @@
                     {
                         "name": "Rice for Kuro",
                         "access_rules": [],
-                        "visibility_rules": ["$missable"],
+                        "visibility_rules": [
+                            "$missable"
+                        ],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 305,
-                        "y": 480,
-                        "size": 10,
+                        "x": 625,
+                        "y": 108,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -2116,16 +2120,18 @@
                     {
                         "name": "Frozen Tears",
                         "access_rules": [],
-                        "visibility_rules": ["$full_game,$missable_full_game"],
+                        "visibility_rules": [
+                            "$full_game,$missable_full_game"
+                        ],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 325,
-                        "y": 480,
-                        "size": 10,
+                        "x": 610,
+                        "y": 108,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
@@ -2142,16 +2148,18 @@
                     {
                         "name": "Taro Persimmon",
                         "access_rules": [],
-                        "visibility_rules": ["$missable"],
+                        "visibility_rules": [
+                            "$missable"
+                        ],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "ST",
-                        "x": 165,
-                        "y": 520,
-                        "size": 10,
+                        "x": 542,
+                        "y": 349,
+                        "size": 14,
                         "shape": "rect"
                     }
                 ]
