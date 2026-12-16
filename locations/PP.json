@@ -5,31 +5,44 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            "$depths_access"
         ],
         "children": [
             {
-                "name": "Headless Ape",
+                "name": "Guardian Ape's Burrow, boss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$svp_access"
                 ],
                 "sections": [
                     {
-                        "name": "Memory",
+                        "name": "Memory: Headless Ape",
                         "access_rules": [],
                         "visibility_rules": [],
                         "item_count": 1
+                    },
+                    {
+                        "name": "Bestowal Ninjutsu",
+                        "access_rules": ["$headless_ape_logic"],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    },
+                    {
+                        "name": "Prayer Bead",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 2
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 118,
-                        "y": 1517,
-                        "size": 6
+                        "x": 165,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -52,9 +65,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 1807,
-                        "y": 497,
-                        "size": 6
+                        "x": 185,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -77,9 +91,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2428,
-                        "y": 164,
-                        "size": 6
+                        "x": 205,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -108,9 +123,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2039,
-                        "y": 621,
-                        "size": 6
+                        "x": 225,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -139,9 +155,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2292,
-                        "y": 2301,
-                        "size": 6
+                        "x": 245,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -164,9 +181,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 305,
-                        "y": 745,
-                        "size": 6
+                        "x": 265,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -189,9 +207,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2278,
-                        "y": 393,
-                        "size": 6
+                        "x": 285,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -214,9 +233,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 1509,
-                        "y": 1626,
-                        "size": 6
+                        "x": 305,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -239,9 +259,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2445,
-                        "y": 1982,
-                        "size": 6
+                        "x": 325,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -264,9 +285,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2222,
-                        "y": 2485,
-                        "size": 6
+                        "x": 345,
+                        "y": 160,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -289,19 +311,20 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 573,
-                        "y": 1361,
-                        "size": 6
+                        "x": 165,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Guardian Apes Burrow, miniboss drop",
+                "name": "Guardian Ape's Burrow, miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$svp_access,$headless_ape_logic"
                 ],
                 "sections": [
                     {
@@ -314,34 +337,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 2106,
-                        "y": 1620,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Guardian Apes Burrow, boss drop",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Bestowal Ninjutsu",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "PP",
-                        "x": 500,
-                        "y": 356,
-                        "size": 6
+                        "x": 185,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -364,9 +363,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 713,
-                        "y": 1786,
-                        "size": 6
+                        "x": 205,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             },
@@ -389,59 +389,10 @@
                 "map_locations": [
                     {
                         "map": "PP",
-                        "x": 1814,
-                        "y": 2241,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Guardian Apes Burrow, boss drop #1",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Prayer Bead",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "PP",
-                        "x": 2392,
-                        "y": 1480,
-                        "size": 6
-                    }
-                ]
-            },
-            {
-                "name": "Guardian Apes Burrow, boss drop #2",
-                "chest_unopened_img": "/images/items/close.png",
-                "chest_opened_img": "/images/items/open.png",
-                "overlay_background": "#000000",
-                "access_rules": [
-                    " "
-                ],
-                "sections": [
-                    {
-                        "name": "Prayer Bead",
-                        "access_rules": [],
-                        "visibility_rules": [],
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "PP",
-                        "x": 2484,
-                        "y": 980,
-                        "size": 6
+                        "x": 225,
+                        "y": 200,
+                        "size": 10,
+                        "shape": "rect"
                     }
                 ]
             }
