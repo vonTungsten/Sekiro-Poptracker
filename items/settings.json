@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Goal Option",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "initial_stage_idx": 0,
+    "codes": "goal_option",
+    "stages": [
+      {
+        "codes": "goal_full_game",
+        "img": "images/settings/fullgame.png",
+        "name": "Goal: Full Game",
+        "inherit_codes": false
+      },
+      {
+        "codes": "goal_shura",
+        "img": "images/settings/shura.png",
+        "name": "Goal: Shura",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Additional Progression Blockers",
+    "type": "toggle",
+    "img": "images/items/story_progress/ap_extras/whistle.png",
+    "initial_active_state": true,
+    "codes": "region_locks"
+  },
+  {
+    "name": "Replace Esoteric Texts with Skills",
+    "type": "toggle",
+    "img": "images/settings/replace_esoteric_texts_with_skills.png",
+    "initial_active_state": false,
+    "codes": "replace_esoteric_texts_with_skills"
+  },
+  {
+    "name": "Enemy Randomizer",
+    "type": "toggle",
+    "img": "images/settings/enemy_randomizer.png",
+    "initial_active_state": true,
+    "codes": "enemy_randomizer"
+  },
+  {
+    "name": "Randomize Bosses",
+    "type": "toggle",
+    "img": "images/settings/randomize_bosses.png",
+    "initial_active_state": true,
+    "codes": "randomize_bosses"
+  },
+  {
+    "name": "Randomize Mini-bosses",
+    "type": "toggle",
+    "img": "images/settings/randomize_minibosses.jpg",
+    "initial_active_state": true,
+    "codes": "randomize_minibosses"
+  },
+  {
+    "name": "Randomize Headless",
+    "type": "toggle",
+    "img": "images/settings/randomize_headless.png",
+    "initial_active_state": false,
+    "codes": "randomize_headless"
+  },
+  {
+    "name": "Randomize Regular Enemies",
+    "type": "toggle",
+    "img": "images/settings/randomize_regular_enemies.jpg",
+    "initial_active_state": true,
+    "codes": "randomize_regular_enemies"
+  },
+  {
+    "name": "Show Missable Locations",
+    "type": "toggle",
+    "img": "images/settings/missed.png",
+    "initial_active_state": true,
+    "codes": "setting_show_missable"
+  }
+]

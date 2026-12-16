@@ -7,5 +7,35 @@ Archipelago:AddLocationHandler("location handler", onLocation)
 Archipelago:AddSetReplyHandler("notify handler", OnNotify)
 Archipelago:AddRetrievedHandler("notify launch handler", OnNotifyLaunch)
 
+function UpdateMapsLayout()
+    if not (string.find(Tracker.ActiveVariantUID, "map")) then
+        return
+    end
+    if Tracker:FindObjectForCode("goal_option").CurrentStage == 0 then
+        Tracker:AddLayouts("layouts/maps/full_game.json")
+    else
+        Tracker:AddLayouts("layouts/maps/shura.json")
+    end
+end
 
-        
+function UpdateKeyItemLayout()
+    local filepath = "layouts/items/item_arrays"
+    if Tracker:FindObjectForCode("goal_option").CurrentStage == 0 then
+        filepath = filepath .. "_full_game"
+    else
+        filepath = filepath .. "_shura"
+    end
+    if Tracker:FindObjectForCode("region_locks").Active then
+        filepath = filepath .. "_ap_extras"
+    end
+    if Tracker:FindObjectForCode("setting_show_missable").Active then
+        filepath = filepath .. "_missable"
+    end
+    filepath = filepath .. ".json"
+    Tracker:AddLayouts(filepath)
+end
+
+ScriptHost:AddWatchForCode("shura-vs-full-game-maps-update", "goal_option", UpdateMapsLayout)
+ScriptHost:AddWatchForCode("shura-vs-full-game-item-update", "goal_option", UpdateKeyItemLayout)
+ScriptHost:AddWatchForCode("ap-extras-item-update", "region_locks", UpdateKeyItemLayout)
+ScriptHost:AddWatchForCode("missables-item-update", "setting_show_missable", UpdateKeyItemLayout)

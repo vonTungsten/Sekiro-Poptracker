@@ -8,6 +8,7 @@ Releases follow semantic versioning:
   - Y = Minor update (new maps, UI changes, feature additions)
   - Z = Hotfix (bug fixes, logic corrections)
 
+<<<<<<< HEAD
 ---
 
 ## Unreleased
@@ -19,20 +20,35 @@ Releases follow semantic versioning:
   >Before each release, this section is moved into the corresponding version entry.
 
   ### Added
-  -
+  - Reworked poptracker layout(s):
+    - Added all items that either give story progress or can unlock new location checks.
+    - Added apworld/poptracker settings.
+    - Added vertical and horizontal layouts, with and without maps.
+    - Hide elements of the layout based on settings.
+
+  - Maps:
+    - ST map
 
   ### Changed
-  -
+  - Added support for Sekiro APWorld 1.1.0
+	- Updated locations / items to reflect the new APWorld
+	- Changed existing settings / layouts / trackers to reflect new logic
+	- Fixed location_mapping not lining up with locations.json
+	- Added access/visibility rules to all regions (including adding helper functions in logic.lua)
+  - Changed shapes of location marker to differentiate the checks accessible by invasion state
 
   ### Fixed
   -
 
   ### Removed
-  -
+  - Obsolete image and location files
+  - Unused pack builder remnants
 
 </details>
 
 ---
+=======
+>>>>>>> origin/main
 
 ## v0.2.0 - 2026-12-16
 
@@ -90,5 +106,3 @@ Releases follow semantic versioning:
   -
   
 </details>
-
----

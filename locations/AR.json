@@ -5,7 +5,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-            " "
+            ""
         ],
         "children": [
             {
@@ -14,27 +14,27 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Scrap Magnetite",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     },
                     {
                         "name": "Prayer Bead",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 3131,
-                        "y": 112,
+                        "x": 830,
+                        "y": 752,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -46,21 +46,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Scrap Iron",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 2416,
-                        "y": 2363,
+                        "x": 160,
+                        "y": 694,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -72,21 +72,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Scrap Iron",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 2298,
-                        "y": 2131,
+                        "x": 840,
+                        "y": 852,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -98,21 +98,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 1513,
-                        "y": 2415,
+                        "x": 465,
+                        "y": 600,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -124,21 +124,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                  "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Ceramic Shard",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 1820,
-                        "y": 1764,
+                        "x": 605,
+                        "y": 660,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -150,21 +150,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Fistful of Ash",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 1446,
-                        "y": 1549,
+                        "x": 505,
+                        "y": 580,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -176,27 +176,27 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Scrap Iron",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     },
                     {
                         "name": "Heavy Coin Purse",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 88,
-                        "y": 1437,
+                        "x": 955,
+                        "y": 141,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -208,21 +208,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access,gatehouse_key"
                 ],
                 "sections": [
                     {
                         "name": "Heavy Coin Purse",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 41,
-                        "y": 2162,
+                        "x": 545,
+                        "y": 705,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -234,21 +234,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Bundled Jizo Statue",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access,$missable_full_game"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 2307,
-                        "y": 1315,
+                        "x": 75,
+                        "y": 786,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -260,21 +260,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access,mibu_breathing"
                 ],
                 "sections": [
                     {
                         "name": "Mibu Balloon of Soul",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 1762,
-                        "y": 5175,
+                        "x": 850,
+                        "y": 822,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -286,21 +286,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Mibu Balloon of Spirit",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 1483,
-                        "y": 2451,
+                        "x": 920,
+                        "y": 191,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -312,21 +312,21 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access,gatehouse_key"
                 ],
                 "sections": [
                     {
                         "name": "Gyoubus Broken Horn",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 2120,
-                        "y": 2017,
+                        "x": 565,
+                        "y": 710,
                         "size": 10,
                         "shape": "rect"
                     }
@@ -338,39 +338,39 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "$ashina_castle_access"
                 ],
                 "sections": [
                     {
                         "name": "Prayer Bead",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$ashina_castle_access"],
                         "item_count": 1
                     }
                 ],
                 "map_locations": [
                     {
                         "map": "AR",
-                        "x": 771,
-                        "y": 1115,
+                        "x": 160,
+                        "y": 757,
                         "size": 10,
                         "shape": "rect"
                     }
                 ]
             },
             {
-                "name": "Leader Shigenori Yamauchi",
+                "name": "miniboss drop",
                 "chest_unopened_img": "/images/items/close.png",
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    
                 ],
                 "sections": [
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable,$is_not_collected|@DT/complete Tutorial/Shinobi Prosthetic"],
                         "item_count": 1
                     }
                 ],
@@ -390,7 +390,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[$ashina_castle_access]"
                 ],
                 "sections": [
                     {
@@ -416,13 +416,13 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[$ashina_castle_access]"
                 ],
                 "sections": [
                     {
                         "name": "Pellet",
                         "access_rules": [],
-                        "visibility_rules": [],
+                        "visibility_rules": ["$missable_full_game"],
                         "item_count": 1
                     }
                 ],
@@ -442,7 +442,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[$ashina_castle_access]"
                 ],
                 "sections": [
                     {
@@ -456,7 +456,7 @@
                     {
                     "map": "AR",
                     "x": 899,
-                    "y": 361,
+                    "y": 391,
                     "size": 10,
                     "shape": "rect"
                 }
@@ -468,7 +468,7 @@
                 "chest_opened_img": "/images/items/open.png",
                 "overlay_background": "#000000",
                 "access_rules": [
-                    " "
+                    "[$ashina_castle_access]"
                 ],
                 "sections": [
                     {

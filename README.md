@@ -5,7 +5,7 @@
     - [Overview](#overview)
     - [Installation](#Installation)
     - [Connect to AP](#connect-to-ap)
-    - [Colors](#colors)
+    - [Location Marker Meanings](#location-marker-meanings)
     - [Getting Help](#getting-help)
     - [Credits](#credits)
 
@@ -40,15 +40,25 @@ A PopTracker Pack is a community created add-on that is designed for a certain g
 5. Now the `AP` Symbol in the top left of the PopTracker should be green and you are good to go.
 
 
-## Colors
+## Location Marker Meanings
 
 | Color  | Meaning |
 |--------|---------|
 | Red    | Checks are not currently accessible. |
+| Yellow | Checks can be accessed out of logic. |
 | Green  | Checks are accessible. |
 | Grey   | Checks have already been collected |
 | Mixed  | Several checks exist under this marker with different levels of accessibility |
 
+| Shape     | Meaning |
+|-----------|---------|
+| Rectangle | Accessible before triggering either invasion of Ashina. |
+| Diamond   | Accessible only after triggering the first invasion (by the Interior Ministry). |
+| Triangle  | Accessible only after triggering the second invasion (by the Central Forces). |
+
+N.B. locations with multiple sections use the shape of the earliest accessible section within them. 
+
+Missable locations can be hidden at any time by turning off the "Show Missable Locations" setting. Note that some missable locations will be hidden automatically once they are no longer accessible, regardless of this setting.
 
 ## Getting Help
 

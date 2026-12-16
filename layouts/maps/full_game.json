@@ -1,0 +1,142 @@
+{
+  "tabbed_maps": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "Ashina Reservoir",
+        "content": {
+          "type": "map",
+          "maps": [
+            "AR"
+          ]
+        }
+      },
+      {
+        "title": "Dilapidated Temple",
+        "content": {
+          "type": "map",
+          "maps": [
+            "DT"
+          ]
+        }
+      },
+      {
+        "title": "Ashina Outskirts",
+        "content": {
+          "type": "map",
+          "maps": [
+            "AO"
+          ]
+        }
+      },
+      {
+        "title": "Ashina Castle",
+        "content": {
+          "type": "map",
+          "maps": [
+            "AC"
+          ]
+        }
+      },
+      {
+        "title": "Inside Ashina Castle",
+        "content": {
+          "type": "map",
+          "maps": [
+            "AC_Inside"
+          ]
+        }
+      },
+      {
+        "title": "Hirata Estate (Dragonspring)",
+        "content": {
+          "type": "map",
+          "maps": [
+            "HE1"
+          ]
+        }
+      },
+      {
+        "title": "Hirata Estate (Estate)",
+        "content": {
+          "type": "map",
+          "maps": [
+            "HE2"
+          ]
+        }
+      },
+      {
+        "title": "Abandoned Dungeon",
+        "content": {
+          "type": "map",
+          "maps": [
+            "AD"
+          ]
+        }
+      },
+      {
+        "title": "Senpou Temple",
+        "content": {
+          "type": "map",
+          "maps": [
+            "ST"
+          ]
+        }
+      },
+      {
+        "title": "Sunken Valley",
+        "content": {
+          "type": "map",
+          "maps": [
+            "SV"
+          ]
+        }
+      },
+      {
+        "title": "Sunken Valley Passage",
+        "content": {
+          "type": "map",
+          "maps": [
+            "SVP"
+          ]
+        }
+      },
+      {
+        "title": "Poison Pool",
+        "content": {
+          "type": "map",
+          "maps": [
+            "PP"
+          ]
+        }
+      },
+      {
+        "title": "Hidden Forest",
+        "content": {
+          "type": "map",
+          "maps": [
+            "HF"
+          ]
+        }
+      },
+      {
+        "title": "Mibu Village",
+        "content": {
+          "type": "map",
+          "maps": [
+            "MV"
+          ]
+        }
+      },
+      {
+        "title": "Fountainhead Palace",
+        "content": {
+          "type": "map",
+          "maps": [
+            "FP"
+          ]
+        }
+      }
+    ]
+  }
+}

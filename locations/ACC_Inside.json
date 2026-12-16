@@ -1,0 +1,94 @@
+[
+    {
+        "name": "ACC_Inside",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            "$second_invasion_access"
+        ],
+        "visibility_rules": [
+            "$full_game"
+        ],
+        "children": [
+            {
+                "name": "Isshins dojo, near miniboss",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Yasharikus Sugar",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC_Inside",
+                        "x": 340,
+                        "y": 480,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "upper tower, before stairs to Ashina Dojo",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Pellet",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC_Inside",
+                        "x": 197,
+                        "y": 277,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            },
+            {
+                "name": "upper tower, map room",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Adamantite Scrap",
+                        "access_rules": [],
+                        "visibility_rules": [],
+                        "item_count": 1
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "AC_Inside",
+                        "x": 430,
+                        "y": 150,
+                        "size": 14,
+                        "shape": "triangle"
+                    }
+                ]
+            }
+        ]
+    }
+]
