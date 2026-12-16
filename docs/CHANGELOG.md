@@ -8,6 +8,7 @@ Releases follow semantic versioning:
   - Y = Minor update (new maps, UI changes, feature additions)
   - Z = Hotfix (bug fixes, logic corrections)
 
+<<<<<<< HEAD
 ---
 
 ## Unreleased
@@ -42,6 +43,8 @@ Releases follow semantic versioning:
 </details>
 
 ---
+=======
+>>>>>>> origin/main
 
 ## v0.1.0 - 2026-08-19
 
@@ -70,5 +73,3 @@ Releases follow semantic versioning:
   -
   
 </details>
-
----
